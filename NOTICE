@@ -10,12 +10,18 @@ Architecture code in train_malinois_arms.py (BassetBranched, Conv1dNorm,
 LinearNorm, GroupedLinear, BranchedLinear) is derived from boda2
 (https://github.com/sjgosai/boda2).
 
-boda2 uses a split license:
-- Model, model weights, and architecture code: MIT License (LICENSE.mit)
-- Rest of the repository: AGPL-3.0 (LICENSE)
+boda2 uses a split license. Its README states (verbatim):
 
-The derived architecture code in this repository falls under MIT per boda2's
-split license terms. No AGPL-3.0-covered code from boda2 is incorporated here.
+  "The model, model weights, and code defining the model architecture are
+   covered under the MIT license"
+
+The rest of the repository is AGPL-3.0. The repo carries both LICENSE
+(AGPL-3.0) and LICENSE.mit. The split is described in prose, not mapped to
+specific directories.
+
+The derived code in this repository (BassetBranched and supporting classes)
+is architecture code — on the MIT side of that split. No AGPL-3.0-covered
+code from boda2 is incorporated here.
 
 The pretrained Malinois checkpoint used for fine-tuning is a model weight
 (MIT-licensed under the split). Fine-tuned checkpoint files (*.pt) are not
