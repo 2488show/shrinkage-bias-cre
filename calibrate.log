@@ -1,0 +1,32 @@
+10000 held-out sequences, 5-fold cross-fitting
+
+========================================================================
+WINNER'S CURSE CHECK  (max of two noisy estimates vs max of truth)
+========================================================================
+K562     off-target max: predicted +0.589 vs measured +0.660  (bias -0.071; per-cell bias -0.001)
+HepG2    off-target max: predicted +0.653 vs measured +0.746  (bias -0.093; per-cell bias -0.015)
+SKNSH    off-target max: predicted +0.624 vs measured +0.721  (bias -0.097; per-cell bias -0.020)
+
+========================================================================
+RANKING MEASURED MinGap - Spearman (out-of-fold)
+========================================================================
+method            K562      HepG2      SKNSH     mean         gain 95% CI
+raw              0.658      0.611      0.677    0.649                   -
+percell          0.658      0.610      0.677    0.648    [-0.001, +0.001]
+softmax          0.662      0.611      0.677    0.650    [-0.001, +0.004]
+learned          0.651      0.562      0.663    0.626    [-0.030, -0.016]
+learned+         0.661      0.614      0.679    0.651    [+0.001, +0.005]
+
+========================================================================
+RANKING MEASURED MinGap - Pearson (out-of-fold)
+========================================================================
+method            K562      HepG2      SKNSH     mean         gain 95% CI
+raw              0.701      0.693      0.701    0.699                   -
+percell          0.702      0.694      0.702    0.699    [-0.000, +0.002]
+softmax          0.704      0.694      0.701    0.699    [-0.000, +0.002]
+learned          0.690      0.655      0.674    0.673    [-0.033, -0.018]
+learned+         0.704      0.695      0.702    0.701    [+0.000, +0.004]
+
+A CI that excludes zero means the recomposition genuinely improves
+ranking of measured specificity. A CI spanning zero means it does not,
+and the honest result is that the shrinkage is not fixable this way.

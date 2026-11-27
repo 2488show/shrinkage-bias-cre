@@ -1,0 +1,45 @@
+wrote preds.tsv: 10000 rows
+
+======================================================================
+A. SPREAD OF THE SIGNAL (measured)
+======================================================================
+quantity                     SD
+K562 activity             1.147
+HepG2 activity            1.017
+SKNSH activity            1.122
+K562 MinGap               0.712
+HepG2 MinGap              0.632
+SKNSH MinGap              0.693
+
+mean activity SD 1.095 vs mean MinGap SD 0.679 -> MinGap spread is 62% of activity spread
+
+======================================================================
+B. PREDICTION ERROR
+======================================================================
+cell         error SD
+K562            0.541
+HepG2           0.468
+SKNSH           0.536
+
+error correlation between cell types:
+  K562 vs HepG2: +0.567
+  K562 vs SKNSH: +0.507
+  HepG2 vs SKNSH: +0.616
+
+error SD of the composed quantity:
+  K562 MinGap:  0.508
+  HepG2 MinGap:  0.456
+  SKNSH MinGap:  0.494
+
+======================================================================
+C. OBSERVED vs WHAT SPREAD AND ERROR PREDICT
+======================================================================
+target      observed r  predicted r   residual
+K562             0.701        0.814     -0.113
+HepG2            0.693        0.811     -0.118
+SKNSH            0.701        0.814     -0.113
+
+If predicted and observed agree, the drop is fully explained by the
+smaller spread of MinGap plus the error it inherits - arithmetic, not
+a hidden model defect. The practical warning still stands: the number
+people report is component accuracy, the number they optimize is not.

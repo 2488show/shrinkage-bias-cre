@@ -1,0 +1,32 @@
+# Virtual environments (1.7–3.5 GB each)
+proto_home/
+venv/
+venv312/
+venv_jax/
+
+# Proto language dependency
+proto-language/
+
+# Binary data arrays (145 MB total; regenerate with prep_arrays.py)
+*.npy
+
+# Model checkpoints (16 MB each)
+*.pt
+
+# Full holdout TSV (17 MB; use mpra_holdout.tsv for 10K subsample)
+mpra_holdout_full.tsv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Claude Code project config
+.claude/
+
+# Environment / secrets
+.env
+.env.*

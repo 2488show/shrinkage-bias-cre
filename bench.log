@@ -1,0 +1,21 @@
+device=mps  epochs=1  seeds=1
+{'train': 601346, 'validation': 56340, 'test': 60055}
+/Users/vmtakx/proto-test/train_arms.py:126: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  tot += float(l) * len(idx)
+  [compose s0] epoch  1  train 0.6226  val 0.7529  44s
+  [direct s0] epoch  1  train 0.8788  val 1.0223  40s
+
+======================================================================
+TEST-SET MinGap ACCURACY  (mean +/- SD over seeds)
+======================================================================
+arm                K562        HepG2        SKNSH      mean
+-- gap_pearson
+compose      0.227±0.000   0.260±0.000   0.294±0.000     0.260
+direct       0.337±0.000   0.371±0.000   0.389±0.000     0.366
+-- gap_spearman
+compose      0.245±0.000   0.146±0.000   0.335±0.000     0.242
+direct       0.337±0.000   0.328±0.000   0.415±0.000     0.360
+
+sanity: compose arm per-cell activity Pearson K562=0.598, HepG2=0.636, SKNSH=0.652
+(Malinois reaches about 0.88 on this holdout)

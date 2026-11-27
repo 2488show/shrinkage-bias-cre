@@ -1,0 +1,16 @@
+21:16:27 Device: mps
+21:16:27 Loaded pretrained checkpoint (4,107,183 params)
+21:17:09 Pre-FT  per-cell: {'K562': np.float32(0.8842017), 'HepG2': np.float32(0.8880148), 'SKNSH': np.float32(0.87853813)}  MinGap: {'K562': np.float32(0.7096813), 'HepG2': np.float32(0.68980247), 'SKNSH': np.float32(0.7048029)}
+/Users/vmtakx/proto-test/venv312/lib/python3.12/site-packages/torch/nn/modules/loss.py:562: UserWarning: reduction: 'mean' divides the total loss by both the batch size and the support size.'batchmean' divides only by the batch size, and aligns with the KL div math definition.'mean' will be changed to behave the same as 'batchmean' in the next major release.
+  return F.kl_div(
+21:28:03 Epoch   1  loss=0.0616  val per-cell: {'K562': np.float32(0.9098468), 'HepG2': np.float32(0.9081891), 'SKNSH': np.float32(0.9039137)}  MinGap: {'K562': np.float32(0.71538365), 'HepG2': np.float32(0.70821357), 'SKNSH': np.float32(0.7109989)}  mean_metric=0.9073  (612s)
+21:28:03   ** New best: 0.9073
+21:39:22 Epoch   2  loss=0.0616  val per-cell: {'K562': np.float32(0.9103975), 'HepG2': np.float32(0.90768826), 'SKNSH': np.float32(0.9047743)}  MinGap: {'K562': np.float32(0.7183666), 'HepG2': np.float32(0.71434987), 'SKNSH': np.float32(0.71021605)}  mean_metric=0.9076  (639s)
+21:39:22   ** New best: 0.9076
+21:50:45 Epoch   3  loss=0.0611  val per-cell: {'K562': np.float32(0.91069996), 'HepG2': np.float32(0.9091212), 'SKNSH': np.float32(0.9053678)}  MinGap: {'K562': np.float32(0.71860147), 'HepG2': np.float32(0.71020997), 'SKNSH': np.float32(0.71191174)}  mean_metric=0.9084  (640s)
+21:50:45   ** New best: 0.9084
+22:01:50 Epoch   4  loss=0.0599  val per-cell: {'K562': np.float32(0.91060925), 'HepG2': np.float32(0.9084755), 'SKNSH': np.float32(0.9038174)}  MinGap: {'K562': np.float32(0.71875846), 'HepG2': np.float32(0.71453047), 'SKNSH': np.float32(0.7132999)}  mean_metric=0.9076  (625s)
+22:12:30 Epoch   5  loss=0.0585  val per-cell: {'K562': np.float32(0.91057885), 'HepG2': np.float32(0.9091257), 'SKNSH': np.float32(0.90476227)}  MinGap: {'K562': np.float32(0.71828735), 'HepG2': np.float32(0.7114912), 'SKNSH': np.float32(0.71068144)}  mean_metric=0.9082  (600s)
+22:13:13 FINAL TEST  per-cell: {'K562': np.float32(0.88135487), 'HepG2': np.float32(0.8853905), 'SKNSH': np.float32(0.87572885)}  MinGap: {'K562': np.float32(0.7034834), 'HepG2': np.float32(0.67834467), 'SKNSH': np.float32(0.6977681)}
+22:13:13 Results saved to malinois_ft_results/compose_seed42.json
+22:13:13 Best model saved to malinois_ft_results/compose_seed42_best.pt

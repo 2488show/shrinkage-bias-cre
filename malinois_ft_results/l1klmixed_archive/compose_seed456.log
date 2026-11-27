@@ -1,0 +1,20 @@
+07:55:57 Device: mps
+07:55:58 Loaded pretrained checkpoint (4,107,183 params)
+07:56:43 Pre-FT (TTA) per-cell: {'K562': 0.88420170545578, 'HepG2': 0.8880147933959961, 'SKNSH': 0.8785381317138672}  MinGap: {'K562': 0.7096812725067139, 'HepG2': 0.6898024678230286, 'SKNSH': 0.7048028707504272}
+/Users/vmtakx/proto-test/venv312/lib/python3.12/site-packages/torch/nn/modules/loss.py:562: UserWarning: reduction: 'mean' divides the total loss by both the batch size and the support size.'batchmean' divides only by the batch size, and aligns with the KL div math definition.'mean' will be changed to behave the same as 'batchmean' in the next major release.
+  return F.kl_div(
+08:08:02 Epoch   1  loss=0.0616  val per-cell: {'K562': 0.8992709517478943, 'HepG2': 0.8965986967086792, 'SKNSH': 0.8950519561767578}  MinGap: {'K562': 0.6863892674446106, 'HepG2': 0.6867350935935974, 'SKNSH': 0.6766157150268555}  mean_metric=0.8970  (652s)
+08:08:02   ** New best: 0.8970 (epoch 1)
+08:19:23 Epoch   2  loss=0.0616  val per-cell: {'K562': 0.8994881510734558, 'HepG2': 0.8951378464698792, 'SKNSH': 0.893164873123169}  MinGap: {'K562': 0.6879817843437195, 'HepG2': 0.6848030090332031, 'SKNSH': 0.6822305917739868}  mean_metric=0.8959  (653s)
+08:30:49 Epoch   3  loss=0.0610  val per-cell: {'K562': 0.9005951881408691, 'HepG2': 0.8971730470657349, 'SKNSH': 0.8960462808609009}  MinGap: {'K562': 0.6933491826057434, 'HepG2': 0.6925832033157349, 'SKNSH': 0.6910060048103333}  mean_metric=0.8979  (659s)
+08:30:49   ** New best: 0.8979 (epoch 3)
+08:42:11 Epoch   4  loss=0.0598  val per-cell: {'K562': 0.9000245332717896, 'HepG2': 0.8964951038360596, 'SKNSH': 0.8950029611587524}  MinGap: {'K562': 0.6945738792419434, 'HepG2': 0.6903680562973022, 'SKNSH': 0.6889527440071106}  mean_metric=0.8972  (655s)
+08:53:32 Epoch   5  loss=0.0584  val per-cell: {'K562': 0.9017877578735352, 'HepG2': 0.8980636596679688, 'SKNSH': 0.8958369493484497}  MinGap: {'K562': 0.6920280456542969, 'HepG2': 0.6908129453659058, 'SKNSH': 0.6866292357444763}  mean_metric=0.8986  (654s)
+08:53:32   ** New best: 0.8986 (epoch 5)
+09:04:52 Epoch   6  loss=0.0570  val per-cell: {'K562': 0.9011132121086121, 'HepG2': 0.8976738452911377, 'SKNSH': 0.8955373764038086}  MinGap: {'K562': 0.6943480968475342, 'HepG2': 0.690320611000061, 'SKNSH': 0.6863473653793335}  mean_metric=0.8981  (653s)
+09:16:14 Epoch   7  loss=0.0562  val per-cell: {'K562': 0.9009565114974976, 'HepG2': 0.8975355625152588, 'SKNSH': 0.8955374956130981}  MinGap: {'K562': 0.6940991878509521, 'HepG2': 0.6899609565734863, 'SKNSH': 0.6869592666625977}  mean_metric=0.8980  (654s)
+09:27:35 Epoch   8  loss=0.0589  val per-cell: {'K562': 0.8971837162971497, 'HepG2': 0.8946728706359863, 'SKNSH': 0.8918200731277466}  MinGap: {'K562': 0.681551992893219, 'HepG2': 0.6788598895072937, 'SKNSH': 0.6801213026046753}  mean_metric=0.8946  (654s)
+09:38:56 Epoch   9  loss=0.0615  val per-cell: {'K562': 0.8977596759796143, 'HepG2': 0.8946455121040344, 'SKNSH': 0.8918765783309937}  MinGap: {'K562': 0.6844484806060791, 'HepG2': 0.6817512512207031, 'SKNSH': 0.6790033578872681}  mean_metric=0.8948  (653s)
+09:50:59 Epoch  10  loss=0.0611  val per-cell: {'K562': 0.897270679473877, 'HepG2': 0.8954377174377441, 'SKNSH': 0.8918912410736084}  MinGap: {'K562': 0.6824965476989746, 'HepG2': 0.680472731590271, 'SKNSH': 0.6791449189186096}  mean_metric=0.8949  (694s)
+/Users/vmtakx/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 14 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

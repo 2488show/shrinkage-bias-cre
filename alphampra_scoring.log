@@ -1,0 +1,241 @@
+JAX backend: cpu
+JAX devices: [CpuDevice(id=0)]
+Loading Gosai-K562-optimal...
+Fetching 35 files:   0%|          | 0/35 [00:00<?, ?it/s]Fetching 35 files: 100%|██████████| 35/35 [00:00<00:00, 2724.79it/s]
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1795713620.930661 14895431 google_auth_provider.cc:196] All attempts to get a Google authentication bearer token failed, returning an empty token. Retrieving token from files failed with "NOT_FOUND: Could not locate the credentials file.". Retrieving token from GCE failed with "FAILED_PRECONDITION: Error executing an HTTP request: libcurl code 6 meaning 'Could not resolve hostname', error details: Could not resolve host: metadata.google.internal".
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+Loading checkpoint from /Users/vmtakx/.cache/huggingface/hub/models--Al-Murphy--alphagenome-encoder-ft/snapshots/430b951c98d2c93000ca50e4d963ca0fe89cb2c0/jax/Gosai-K562-optimal/stage2
+  Custom heads: ['s2f_joint_s2_k562_42']
+  Model type: Minimal (encoder + heads only)
+Loading pretrained AlphaGenome model...
+  Using local checkpoint at: /Users/vmtakx/.cache/huggingface/hub/models--google--alphagenome-all-folds/snapshots/a8f293a76ee73d5b57f3bf2ae146510589fcf187
+✓ Pretrained model loaded
+Initializing heads: ['s2f_joint_s2_k562_42']
+Initializing parameters... (seq_len=600)
+✓ Head parameters initialized
+Merging pretrained backbone with heads...
+✓ Parameters merged
+✓ Model created successfully
+  Total parameters: 454,651,526
+  Heads: ['s2f_joint_s2_k562_42']
+Loading minimal model from checkpoint (encoder + custom heads only)...
+  Creating model structure with encoder-only forward (init_seq_len=600bp)...
+Loading pretrained AlphaGenome model...
+  Using local checkpoint at: /Users/vmtakx/.cache/huggingface/hub/models--google--alphagenome-all-folds/snapshots/a8f293a76ee73d5b57f3bf2ae146510589fcf187
+✓ Pretrained model loaded
+Initializing heads: ['s2f_joint_s2_k562_42']
+Initializing parameters... (seq_len=600)
+✓ Head parameters initialized
+Merging pretrained backbone with heads...
+✓ Parameters merged
+✓ Model created successfully
+  Total parameters: 454,651,526
+  Heads: ['s2f_joint_s2_k562_42']
+✓ Minimal model loaded (encoder + custom heads, encoder-only forward)
+✓ Checkpoint loaded successfully
+  Total parameters: 454,651,526
+Fetching 35 files:   0%|          | 0/35 [00:00<?, ?it/s]Fetching 35 files: 100%|██████████| 35/35 [00:00<00:00, 6391.53it/s]
+  Gosai-K562-optimal loaded (454,651,526 params)
+Loading Gosai-HepG2-optimal...
+Fetching 37 files:   0%|          | 0/37 [00:00<?, ?it/s]Fetching 37 files:   3%|▎         | 1/37 [00:00<00:10,  3.38it/s]Fetching 37 files:   8%|▊         | 3/37 [00:00<00:04,  6.97it/s]Fetching 37 files:  14%|█▎        | 5/37 [00:00<00:03, 10.35it/s]Fetching 37 files:  19%|█▉        | 7/37 [00:00<00:02, 11.60it/s]Fetching 37 files:  24%|██▍       | 9/37 [00:01<00:03,  9.00it/s]Fetching 37 files:  30%|██▉       | 11/37 [00:07<00:31,  1.20s/it]Fetching 37 files:  32%|███▏      | 12/37 [00:15<01:04,  2.60s/it]Fetching 37 files:  35%|███▌      | 13/37 [00:16<00:53,  2.23s/it]Fetching 37 files:  38%|███▊      | 14/37 [00:17<00:42,  1.86s/it]Fetching 37 files:  41%|████      | 15/37 [00:17<00:33,  1.52s/it]Fetching 37 files:  43%|████▎     | 16/37 [00:18<00:25,  1.21s/it]Fetching 37 files:  46%|████▌     | 17/37 [00:18<00:21,  1.08s/it]Fetching 37 files:  49%|████▊     | 18/37 [00:19<00:18,  1.01it/s]Fetching 37 files:  51%|█████▏    | 19/37 [00:20<00:17,  1.02it/s]Fetching 37 files:  54%|█████▍    | 20/37 [00:21<00:14,  1.21it/s]Fetching 37 files:  57%|█████▋    | 21/37 [00:21<00:12,  1.32it/s]Fetching 37 files:  59%|█████▉    | 22/37 [00:22<00:10,  1.43it/s]Fetching 37 files:  62%|██████▏   | 23/37 [00:22<00:08,  1.70it/s]Fetching 37 files:  65%|██████▍   | 24/37 [00:23<00:07,  1.82it/s]Fetching 37 files:  68%|██████▊   | 25/37 [00:24<00:08,  1.45it/s]Fetching 37 files:  73%|███████▎  | 27/37 [00:24<00:04,  2.08it/s]Fetching 37 files:  76%|███████▌  | 28/37 [00:24<00:04,  2.21it/s]Fetching 37 files:  78%|███████▊  | 29/37 [00:25<00:03,  2.24it/s]Fetching 37 files:  81%|████████  | 30/37 [00:25<00:03,  2.33it/s]Fetching 37 files:  84%|████████▍ | 31/37 [00:26<00:02,  2.40it/s]Fetching 37 files:  86%|████████▋ | 32/37 [00:26<00:02,  2.11it/s]Fetching 37 files:  89%|████████▉ | 33/37 [00:32<00:07,  1.89s/it]Fetching 37 files:  92%|█████████▏| 34/37 [00:36<00:08,  2.68s/it]Fetching 37 files:  95%|█████████▍| 35/37 [00:39<00:05,  2.79s/it]Fetching 37 files:  97%|█████████▋| 36/37 [01:49<00:22, 22.76s/it]Fetching 37 files: 100%|██████████| 37/37 [01:51<00:00, 16.61s/it]Fetching 37 files: 100%|██████████| 37/37 [01:51<00:00,  3.03s/it]
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+Loading checkpoint from /Users/vmtakx/.cache/huggingface/hub/models--Al-Murphy--alphagenome-encoder-ft/snapshots/430b951c98d2c93000ca50e4d963ca0fe89cb2c0/jax/Gosai-HepG2-optimal/stage2
+  Custom heads: ['s2f_joint_s2_hepg2_42']
+  Model type: Minimal (encoder + heads only)
+Loading pretrained AlphaGenome model...
+  Using local checkpoint at: /Users/vmtakx/.cache/huggingface/hub/models--google--alphagenome-all-folds/snapshots/a8f293a76ee73d5b57f3bf2ae146510589fcf187
+✓ Pretrained model loaded
+Initializing heads: ['s2f_joint_s2_hepg2_42']
+Initializing parameters... (seq_len=600)
+✓ Head parameters initialized
+Merging pretrained backbone with heads...
+✓ Parameters merged
+✓ Model created successfully
+  Total parameters: 454,651,526
+  Heads: ['s2f_joint_s2_hepg2_42']
+Loading minimal model from checkpoint (encoder + custom heads only)...
+  Creating model structure with encoder-only forward (init_seq_len=600bp)...
+Loading pretrained AlphaGenome model...
+  Using local checkpoint at: /Users/vmtakx/.cache/huggingface/hub/models--google--alphagenome-all-folds/snapshots/a8f293a76ee73d5b57f3bf2ae146510589fcf187
+✓ Pretrained model loaded
+Initializing heads: ['s2f_joint_s2_hepg2_42']
+Initializing parameters... (seq_len=600)
+✓ Head parameters initialized
+Merging pretrained backbone with heads...
+✓ Parameters merged
+✓ Model created successfully
+  Total parameters: 454,651,526
+  Heads: ['s2f_joint_s2_hepg2_42']
+✓ Minimal model loaded (encoder + custom heads, encoder-only forward)
+✓ Checkpoint loaded successfully
+  Total parameters: 454,651,526
+Fetching 37 files:   0%|          | 0/37 [00:00<?, ?it/s]Fetching 37 files: 100%|██████████| 37/37 [00:00<00:00, 3256.79it/s]
+  Gosai-HepG2-optimal loaded (454,651,526 params)
+Loading Gosai-SKNSH-optimal...
+Fetching 34 files:   0%|          | 0/34 [00:00<?, ?it/s]Fetching 34 files:   3%|▎         | 1/34 [00:00<00:13,  2.45it/s]Fetching 34 files:  12%|█▏        | 4/34 [00:00<00:03,  8.51it/s]Fetching 34 files:  18%|█▊        | 6/34 [00:00<00:03,  9.29it/s]Fetching 34 files:  26%|██▋       | 9/34 [00:00<00:02, 11.38it/s]Fetching 34 files:  32%|███▏      | 11/34 [00:01<00:04,  4.95it/s]Fetching 34 files:  35%|███▌      | 12/34 [00:02<00:05,  4.12it/s]Fetching 34 files:  38%|███▊      | 13/34 [00:02<00:05,  4.02it/s]Fetching 34 files:  41%|████      | 14/34 [00:02<00:04,  4.10it/s]Fetching 34 files:  44%|████▍     | 15/34 [00:03<00:06,  3.01it/s]Fetching 34 files:  47%|████▋     | 16/34 [00:03<00:05,  3.21it/s]Fetching 34 files:  50%|█████     | 17/34 [00:04<00:06,  2.51it/s]Fetching 34 files:  53%|█████▎    | 18/34 [00:04<00:05,  2.91it/s]Fetching 34 files:  56%|█████▌    | 19/34 [00:05<00:06,  2.36it/s]Fetching 34 files:  59%|█████▉    | 20/34 [00:05<00:04,  2.84it/s]Fetching 34 files:  62%|██████▏   | 21/34 [00:05<00:05,  2.48it/s]Fetching 34 files:  65%|██████▍   | 22/34 [00:05<00:03,  3.13it/s]Fetching 34 files:  68%|██████▊   | 23/34 [00:18<00:43,  3.98s/it]Fetching 34 files:  71%|███████   | 24/34 [00:21<00:35,  3.58s/it]Fetching 34 files:  74%|███████▎  | 25/34 [00:21<00:24,  2.73s/it]Fetching 34 files:  76%|███████▋  | 26/34 [00:22<00:16,  2.11s/it]Fetching 34 files:  79%|███████▉  | 27/34 [00:23<00:11,  1.70s/it]Fetching 34 files:  82%|████████▏ | 28/34 [01:09<01:30, 15.15s/it]Fetching 34 files:  85%|████████▌ | 29/34 [01:14<00:59, 11.88s/it]Fetching 34 files:  88%|████████▊ | 30/34 [01:15<00:34,  8.73s/it]Fetching 34 files:  91%|█████████ | 31/34 [01:18<00:21,  7.10s/it]Fetching 34 files:  94%|█████████▍| 32/34 [01:34<00:19,  9.63s/it]Fetching 34 files:  97%|█████████▋| 33/34 [01:37<00:07,  7.71s/it]Fetching 34 files: 100%|██████████| 34/34 [01:41<00:00,  6.59s/it]Fetching 34 files: 100%|██████████| 34/34 [01:41<00:00,  2.99s/it]
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+/Users/vmtakx/proto-test/venv_jax/lib/python3.12/site-packages/pyfaidx/__init__.py:593: UserWarning: for fsspec: HTTPFileSystem assuming index is current
+  warnings.warn("for fsspec: %s assuming index is current" % type(self._fs).__name__)
+Loading checkpoint from /Users/vmtakx/.cache/huggingface/hub/models--Al-Murphy--alphagenome-encoder-ft/snapshots/430b951c98d2c93000ca50e4d963ca0fe89cb2c0/jax/Gosai-SKNSH-optimal/stage2
+  Custom heads: ['s2f_joint_s2_sknsh_42']
+  Model type: Minimal (encoder + heads only)
+Loading pretrained AlphaGenome model...
+  Using local checkpoint at: /Users/vmtakx/.cache/huggingface/hub/models--google--alphagenome-all-folds/snapshots/a8f293a76ee73d5b57f3bf2ae146510589fcf187
+✓ Pretrained model loaded
+Initializing heads: ['s2f_joint_s2_sknsh_42']
+Initializing parameters... (seq_len=600)
+✓ Head parameters initialized
+Merging pretrained backbone with heads...
+✓ Parameters merged
+✓ Model created successfully
+  Total parameters: 454,651,526
+  Heads: ['s2f_joint_s2_sknsh_42']
+Loading minimal model from checkpoint (encoder + custom heads only)...
+  Creating model structure with encoder-only forward (init_seq_len=600bp)...
+Loading pretrained AlphaGenome model...
+  Using local checkpoint at: /Users/vmtakx/.cache/huggingface/hub/models--google--alphagenome-all-folds/snapshots/a8f293a76ee73d5b57f3bf2ae146510589fcf187
+✓ Pretrained model loaded
+Initializing heads: ['s2f_joint_s2_sknsh_42']
+Initializing parameters... (seq_len=600)
+✓ Head parameters initialized
+Merging pretrained backbone with heads...
+✓ Parameters merged
+✓ Model created successfully
+  Total parameters: 454,651,526
+  Heads: ['s2f_joint_s2_sknsh_42']
+✓ Minimal model loaded (encoder + custom heads, encoder-only forward)
+✓ Checkpoint loaded successfully
+  Total parameters: 454,651,526
+Fetching 34 files:   0%|          | 0/34 [00:00<?, ?it/s]Fetching 34 files: 100%|██████████| 34/34 [00:00<00:00, 3664.18it/s]
+  Gosai-SKNSH-optimal loaded (454,651,526 params)
+
+======================================================================
+BENCHMARK: 20 sequences with RC averaging
+======================================================================
+  20 seqs x 3 cells: 6.2s (308 ms/seq for 3-cell scoring)
+  Extrapolation for 10K: 51 min (0.9 h)
+
+======================================================================
+SCORING: 10,000 sequences
+======================================================================
+  Scoring K562...
+    K562: 584.8s (58 ms/seq)
+  Scoring HepG2...
+    HepG2: 597.8s (60 ms/seq)
+  Scoring SKNSH...
+    SKNSH: 594.0s (59 ms/seq)
+Saved alphampra_preds_10k.tsv
+
+======================================================================
+ALPHAMPRA RESULTS
+======================================================================
+
+======================================================================
+DIAGNOSTICS: alphaMPRA
+======================================================================
+
+--- Pearson r ---
+  K562 per-cell: 0.9277
+  HepG2 per-cell: 0.9324
+  SKNSH per-cell: 0.9192
+  K562 MinGap:   0.7945
+  HepG2 MinGap:   0.7863
+  SKNSH MinGap:   0.7883
+
+  Mean per-cell: 0.9264
+  Mean MinGap:   0.7897
+  Relative drop: -14.8%
+
+--- A. Signal spread (measured) ---
+  Mean activity SD:  1.095
+  Mean MinGap SD:    0.679
+  Ratio:             0.620
+
+--- B. Cross-cell error correlation ---
+  corr(err_K562, err_HepG2): +0.497
+  corr(err_K562, err_SKNSH): +0.435
+  corr(err_HepG2, err_SKNSH): +0.543
+
+--- C. Predicted vs measured MinGap SD ---
+  K562: pred SD=0.418, meas SD=0.712, ratio=0.587
+  HepG2: pred SD=0.389, meas SD=0.632, ratio=0.615
+  SKNSH: pred SD=0.402, meas SD=0.693, ratio=0.581
+
+--- D. Error-signal correlation ---
+  K562: per-cell err~signal r=-0.396, MinGap err~signal r=-0.570
+  HepG2: per-cell err~signal r=-0.313, MinGap err~signal r=-0.592
+  SKNSH: per-cell err~signal r=-0.400, MinGap err~signal r=-0.577
+
+======================================================================
+MALINOIS RESULTS (from preds.tsv, same 10K sequences)
+======================================================================
+
+======================================================================
+DIAGNOSTICS: Malinois
+======================================================================
+
+--- Pearson r ---
+  K562 per-cell: 0.8845
+  HepG2 per-cell: 0.8906
+  SKNSH per-cell: 0.8799
+  K562 MinGap:   0.7014
+  HepG2 MinGap:   0.6928
+  SKNSH MinGap:   0.7014
+
+  Mean per-cell: 0.8850
+  Mean MinGap:   0.6985
+  Relative drop: -21.1%
+
+--- A. Signal spread (measured) ---
+  Mean activity SD:  1.095
+  Mean MinGap SD:    0.679
+  Ratio:             0.620
+
+--- B. Cross-cell error correlation ---
+  corr(err_K562, err_HepG2): +0.567
+  corr(err_K562, err_SKNSH): +0.507
+  corr(err_HepG2, err_SKNSH): +0.616
+
+--- C. Predicted vs measured MinGap SD ---
+  K562: pred SD=0.507, meas SD=0.712, ratio=0.711
+  HepG2: pred SD=0.432, meas SD=0.632, ratio=0.683
+  SKNSH: pred SD=0.485, meas SD=0.693, ratio=0.699
+
+--- D. Error-signal correlation ---
+  K562: per-cell err~signal r=-0.594, MinGap err~signal r=-0.703
+  HepG2: per-cell err~signal r=-0.579, MinGap err~signal r=-0.731
+  SKNSH: per-cell err~signal r=-0.566, MinGap err~signal r=-0.715
+
+======================================================================
+THREE-PREDICTOR TREND
+======================================================================
+Predictor              Per-cell r     MinGap r    Rel. drop
+------------------------------------------------------------
+Compact CNN                 0.683        0.323       -52.7%
+Malinois                   0.8850       0.6985        -21.1%
+alphaMPRA                  0.9264       0.7897        -14.8%
+
+If relative drop DECREASES with better per-cell r:
+  -> 'The cost of composing decreases with predictor quality'
+If relative drop stays ~constant:
+  -> 'The composition cost is architecture-independent (~21%)'

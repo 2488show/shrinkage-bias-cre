@@ -1,0 +1,35 @@
+loaded 1000 rows; 957 are exactly 200 bp (43 dropped: Malinois requires a fixed insert length)
+
+scoring 957 sequences on CPU ...
+First-time setup for malinois. Installing dependencies. This is a one-time process; subsequent runs will start much faster.
+Removed 1 proto-tools env registrations from /Users/vmtakx/.conda/environments.txt
+Setting up environment for malinois
+Downloading Malinois artifact from https://zenodo.org/records/10698014/files/MODELS-malinois_artifacts__20211113_021200__287348.tar.gz?download=1 to /Users/vmtakx/proto-test/proto_home/proto_model_cache/malinois/MODELS-malinois_artifacts__20211113_021200__287348.tar.gz
+Extracting Malinois artifact /Users/vmtakx/proto-test/proto_home/proto_model_cache/malinois/MODELS-malinois_artifacts__20211113_021200__287348.tar.gz to /Users/vmtakx/proto-test/proto_home/proto_model_cache/malinois/malinois_artifacts
+done in 45.8s (47.8 ms per sequence)
+
+====================================================================
+1. PIPELINE CHECK - predicted vs measured on held-out chr 7/13
+   (Gosai et al report Pearson r about 0.88 here)
+====================================================================
+cell      Pearson r   Spearman
+K562          0.894      0.805
+HepG2         0.882      0.813
+SKNSH         0.884      0.816
+
+====================================================================
+2. RANKING MEASURED SPECIFICITY (MinGap)
+   single   = predicted target activity alone
+   composed = predicted target minus predicted max off-target
+====================================================================
+target     single rho   composed rho     gain
+K562            0.208          0.644   +0.437
+HepG2           0.008          0.607   +0.599
+SKNSH           0.176          0.653   +0.477
+
+mean gain from composing: +0.504
+
+A clearly positive gain means composition helps rank real measured
+specificity, which is the premise the thesis would rest on.
+A gain near zero means the premise does not hold and the angle needs
+to change. Either way this number decides it.

@@ -1,0 +1,112 @@
+device=mps  epochs=40  seeds=3
+{'train': 601346, 'validation': 56340, 'test': 60055}
+  [compose s0] epoch  1  train 0.6745  val 0.8619  41s
+  [compose s0] epoch  2  train 0.5650  val 1.3023  40s
+  [compose s0] epoch  3  train 0.5167  val 0.7104  40s
+  [compose s0] epoch  4  train 0.4858  val 0.6613  40s
+  [compose s0] epoch  5  train 0.4641  val 0.6569  41s
+  [compose s0] epoch  6  train 0.4456  val 0.7706  41s
+  [compose s0] epoch  7  train 0.4319  val 0.6448  42s
+  [compose s0] epoch  8  train 0.4184  val 0.7041  41s
+  [compose s0] epoch  9  train 0.4101  val 0.6474  41s
+  [compose s0] epoch 10  train 0.3997  val 0.6489  41s
+  [compose s0] epoch 11  train 0.3714  val 0.6415  40s
+  [compose s0] epoch 12  train 0.3589  val 0.6432  40s
+  [compose s0] epoch 13  train 0.3521  val 0.6687  40s
+  [compose s0] epoch 14  train 0.3478  val 0.6570  41s
+  [compose s0] epoch 15  train 0.3373  val 0.6520  41s
+  [compose s0] epoch 16  train 0.3338  val 0.6549  41s
+  [compose s0] epoch 17  train 0.3314  val 0.6555  40s
+  [compose s0] early stop at epoch 17
+  [compose s1] epoch  1  train 0.6738  val 0.8782  41s
+  [compose s1] epoch  2  train 0.5694  val 0.7714  41s
+  [compose s1] epoch  3  train 0.5210  val 0.7167  41s
+  [compose s1] epoch  4  train 0.4890  val 0.7431  41s
+  [compose s1] epoch  5  train 0.4672  val 0.6543  41s
+  [compose s1] epoch  6  train 0.4507  val 0.6670  41s
+  [compose s1] epoch  7  train 0.4362  val 0.7140  41s
+  [compose s1] epoch  8  train 0.4236  val 0.6384  41s
+  [compose s1] epoch  9  train 0.4137  val 0.7088  41s
+  [compose s1] epoch 10  train 0.4046  val 0.6588  41s
+  [compose s1] epoch 11  train 0.3958  val 0.6592  41s
+  [compose s1] epoch 12  train 0.3678  val 0.6481  41s
+  [compose s1] epoch 13  train 0.3561  val 0.6533  41s
+  [compose s1] epoch 14  train 0.3496  val 0.6569  42s
+  [compose s1] early stop at epoch 14
+  [compose s2] epoch  1  train 0.6691  val 1.3415  42s
+  [compose s2] epoch  2  train 0.5624  val 0.7442  41s
+  [compose s2] epoch  3  train 0.5154  val 0.9433  41s
+  [compose s2] epoch  4  train 0.4883  val 0.6616  41s
+  [compose s2] epoch  5  train 0.4658  val 0.6544  41s
+  [compose s2] epoch  6  train 0.4466  val 0.6481  41s
+  [compose s2] epoch  7  train 0.4328  val 0.6471  41s
+  [compose s2] epoch  8  train 0.4203  val 0.6432  41s
+  [compose s2] epoch  9  train 0.4101  val 0.6889  41s
+  [compose s2] epoch 10  train 0.4007  val 0.6276  41s
+  [compose s2] epoch 11  train 0.3936  val 0.6349  41s
+  [compose s2] epoch 12  train 0.3862  val 0.6450  43s
+  [compose s2] epoch 13  train 0.3788  val 0.6639  44s
+  [compose s2] epoch 14  train 0.3529  val 0.6390  42s
+  [compose s2] epoch 15  train 0.3418  val 0.6370  42s
+  [compose s2] epoch 16  train 0.3363  val 0.6426  42s
+  [compose s2] early stop at epoch 16
+  [direct s0] epoch  1  train 0.9061  val 0.9759  42s
+  [direct s0] epoch  2  train 0.8321  val 0.9464  43s
+  [direct s0] epoch  3  train 0.7886  val 1.0590  41s
+  [direct s0] epoch  4  train 0.7560  val 0.9183  41s
+  [direct s0] epoch  5  train 0.7299  val 0.9441  41s
+  [direct s0] epoch  6  train 0.7066  val 0.9208  41s
+  [direct s0] epoch  7  train 0.6883  val 0.9008  41s
+  [direct s0] epoch  8  train 0.6705  val 0.8836  41s
+  [direct s0] epoch  9  train 0.6609  val 0.9091  41s
+  [direct s0] epoch 10  train 0.6452  val 0.9013  41s
+  [direct s0] epoch 11  train 0.6368  val 0.9066  41s
+  [direct s0] epoch 12  train 0.5976  val 0.9018  41s
+  [direct s0] epoch 13  train 0.5802  val 0.9230  42s
+  [direct s0] epoch 14  train 0.5709  val 0.9207  43s
+  [direct s0] early stop at epoch 14
+  [direct s1] epoch  1  train 0.9072  val 1.1236  43s
+  [direct s1] epoch  2  train 0.8336  val 0.9327  42s
+  [direct s1] epoch  3  train 0.7917  val 0.9000  43s
+  [direct s1] epoch  4  train 0.7582  val 0.9059  43s
+  [direct s1] epoch  5  train 0.7325  val 0.9100  43s
+  [direct s1] epoch  6  train 0.7104  val 0.9029  41s
+  [direct s1] epoch  7  train 0.6652  val 0.8922  42s
+  [direct s1] epoch  8  train 0.6443  val 0.9092  42s
+  [direct s1] epoch  9  train 0.6301  val 0.9013  42s
+  [direct s1] epoch 10  train 0.6210  val 0.9182  42s
+  [direct s1] epoch 11  train 0.6011  val 0.9175  41s
+  [direct s1] epoch 12  train 0.5964  val 0.9195  41s
+  [direct s1] epoch 13  train 0.5916  val 0.9289  41s
+  [direct s1] early stop at epoch 13
+  [direct s2] epoch  1  train 0.9060  val 0.9867  41s
+  [direct s2] epoch  2  train 0.8322  val 0.9972  41s
+  [direct s2] epoch  3  train 0.7893  val 0.9099  41s
+  [direct s2] epoch  4  train 0.7591  val 0.9184  41s
+  [direct s2] epoch  5  train 0.7326  val 0.9633  42s
+  [direct s2] epoch  6  train 0.7092  val 0.9188  42s
+  [direct s2] epoch  7  train 0.6607  val 0.9146  42s
+  [direct s2] epoch  8  train 0.6427  val 0.9174  42s
+  [direct s2] epoch  9  train 0.6297  val 0.9023  41s
+  [direct s2] epoch 10  train 0.6189  val 0.8951  41s
+  [direct s2] epoch 11  train 0.6084  val 0.9197  41s
+  [direct s2] epoch 12  train 0.6006  val 0.9192  41s
+  [direct s2] epoch 13  train 0.5918  val 0.9271  41s
+  [direct s2] epoch 14  train 0.5752  val 0.9315  41s
+  [direct s2] epoch 15  train 0.5694  val 0.9505  41s
+  [direct s2] epoch 16  train 0.5658  val 0.9493  41s
+  [direct s2] early stop at epoch 16
+
+======================================================================
+TEST-SET MinGap ACCURACY  (mean +/- SD over seeds)
+======================================================================
+arm                K562        HepG2        SKNSH      mean
+-- gap_pearson
+compose      0.312±0.008   0.284±0.015   0.372±0.012     0.323
+direct       0.426±0.005   0.408±0.003   0.457±0.006     0.430
+-- gap_spearman
+compose      0.316±0.008   0.225±0.011   0.400±0.007     0.314
+direct       0.421±0.002   0.355±0.003   0.472±0.004     0.416
+
+sanity: compose arm per-cell activity Pearson K562=0.662, HepG2=0.686, SKNSH=0.701
+(Malinois reaches about 0.88 on this holdout)

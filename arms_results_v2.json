@@ -1,0 +1,127 @@
+{
+  "experiment": "Chapter 3 compact CNN ablation (compose vs direct training objective)",
+  "training_config": {
+    "architecture": "Basset (3-layer CNN)",
+    "parameters": "239K",
+    "conv_channels": [
+      128,
+      128,
+      128
+    ],
+    "conv_kernels": [
+      15,
+      5,
+      3
+    ],
+    "pooling": "MaxPool1d(4) after each block",
+    "head": "Flatten -> Linear(384,256) -> ReLU -> Dropout(0.2) -> Linear(256,3)",
+    "loss": "MSELoss",
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "scheduler": "ReduceLROnPlateau(factor=0.3, patience=2)",
+    "batch_size": 256,
+    "max_epochs": 20,
+    "early_stop_patience": 6,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "rc_augmentation": true,
+    "target_preprocessing": "z-scored per arm (mean/std from training set)",
+    "test_time_augmentation": false,
+    "eval_set": "full 60,055-sequence holdout (chr 7/13)",
+    "device": "MPS (Apple M4)"
+  },
+  "compose": [
+    {
+      "gap_pearson": {
+        "K562": 0.32305413484573364,
+        "HepG2": 0.30571067333221436,
+        "SKNSH": 0.38479533791542053
+      },
+      "gap_spearman": {
+        "K562": 0.32737777876810314,
+        "HepG2": 0.2403924676637436,
+        "SKNSH": 0.40782729441272414
+      },
+      "activity_pearson": {
+        "K562": 0.6615313291549683,
+        "HepG2": 0.6794348955154419,
+        "SKNSH": 0.7010512351989746
+      }
+    },
+    {
+      "gap_pearson": {
+        "K562": 0.30774104595184326,
+        "HepG2": 0.2696627676486969,
+        "SKNSH": 0.3565063774585724
+      },
+      "gap_spearman": {
+        "K562": 0.30728715334840473,
+        "HepG2": 0.2209618384024011,
+        "SKNSH": 0.39077901850517544
+      },
+      "activity_pearson": {
+        "K562": 0.660426139831543,
+        "HepG2": 0.6838327646255493,
+        "SKNSH": 0.6957396268844604
+      }
+    },
+    {
+      "gap_pearson": {
+        "K562": 0.3040527105331421,
+        "HepG2": 0.27802684903144836,
+        "SKNSH": 0.37349045276641846
+      },
+      "gap_spearman": {
+        "K562": 0.3137955949643928,
+        "HepG2": 0.21510229683943996,
+        "SKNSH": 0.4015634365442233
+      },
+      "activity_pearson": {
+        "K562": 0.6629525423049927,
+        "HepG2": 0.6939685344696045,
+        "SKNSH": 0.7067172527313232
+      }
+    }
+  ],
+  "direct": [
+    {
+      "gap_pearson": {
+        "K562": 0.432542622089386,
+        "HepG2": 0.41169241070747375,
+        "SKNSH": 0.4646967053413391
+      },
+      "gap_spearman": {
+        "K562": 0.4229432795570639,
+        "HepG2": 0.3514359887175999,
+        "SKNSH": 0.47723910976157985
+      }
+    },
+    {
+      "gap_pearson": {
+        "K562": 0.4246829152107239,
+        "HepG2": 0.40965569019317627,
+        "SKNSH": 0.45290058851242065
+      },
+      "gap_spearman": {
+        "K562": 0.42247587468325526,
+        "HepG2": 0.35808797656497215,
+        "SKNSH": 0.4676320809253766
+      }
+    },
+    {
+      "gap_pearson": {
+        "K562": 0.4197308123111725,
+        "HepG2": 0.40346845984458923,
+        "SKNSH": 0.4527873396873474
+      },
+      "gap_spearman": {
+        "K562": 0.41904189566878186,
+        "HepG2": 0.3548224947897251,
+        "SKNSH": 0.4706786843283647
+      }
+    }
+  ]
+}

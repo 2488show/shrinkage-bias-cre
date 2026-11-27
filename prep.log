@@ -1,0 +1,8 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'train': 668946, 'validation': 62406, 'test': 66712}
+Filter (num_proc=8):   0%|          | 0/668946 [00:00<?, ? examples/s]Filter (num_proc=8):   5%|▌         | 36000/668946 [00:00<00:02, 310037.85 examples/s]Filter (num_proc=8):  52%|█████▏    | 351000/668946 [00:00<00:00, 1849400.07 examples/s]Filter (num_proc=8): 100%|██████████| 668946/668946 [00:00<00:00, 1805814.68 examples/s]
+train        601346 seqs  X (601346, 200) 120 MB  Y (601346, 3)  non-ACGT rows 0
+Filter (num_proc=8):   0%|          | 0/62406 [00:00<?, ? examples/s]Filter (num_proc=8): 100%|██████████| 62406/62406 [00:00<00:00, 490270.87 examples/s]
+validation    56340 seqs  X (56340, 200) 11 MB  Y (56340, 3)  non-ACGT rows 0
+Filter (num_proc=8):   0%|          | 0/66712 [00:00<?, ? examples/s]Filter (num_proc=8): 100%|██████████| 66712/66712 [00:00<00:00, 503935.90 examples/s]
+test          60055 seqs  X (60055, 200) 12 MB  Y (60055, 3)  non-ACGT rows 0

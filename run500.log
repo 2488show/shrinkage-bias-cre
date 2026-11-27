@@ -1,0 +1,895 @@
+device=cpu  num_steps=500
+intron 297 bp, construct 1000 bp
+first run downloads the SpliceTransformer checkpoint (120 MB) and builds its env
+
+Starting worker
+Running splice_transformer
+Running splice_transformer
+step    1 | splice_boundary=0.9535 splice_specificity_brain_max=0.9580 splice_specificity_blood_min=0.0212
+Running splice_transformer
+step    2 | splice_boundary=0.9513 splice_specificity_brain_max=0.9607 splice_specificity_blood_min=0.0183
+step    3 | splice_boundary=0.9513 splice_specificity_brain_max=0.9607 splice_specificity_blood_min=0.0183
+Running splice_transformer
+step    4 | splice_boundary=0.9519 splice_specificity_brain_max=0.9600 splice_specificity_blood_min=0.0187
+step    5 | splice_boundary=0.9519 splice_specificity_brain_max=0.9600 splice_specificity_blood_min=0.0187
+Running splice_transformer
+step    6 | splice_boundary=0.9582 splice_specificity_brain_max=0.9651 splice_specificity_blood_min=0.0165
+Running splice_transformer
+step    7 | splice_boundary=0.9598 splice_specificity_brain_max=0.9673 splice_specificity_blood_min=0.0156
+step    8 | splice_boundary=0.9598 splice_specificity_brain_max=0.9673 splice_specificity_blood_min=0.0156
+Running splice_transformer
+step    9 | splice_boundary=0.9621 splice_specificity_brain_max=0.9665 splice_specificity_blood_min=0.0176
+Running splice_transformer
+step   10 | splice_boundary=0.9584 splice_specificity_brain_max=0.9635 splice_specificity_blood_min=0.0182
+step   11 | splice_boundary=0.9584 splice_specificity_brain_max=0.9635 splice_specificity_blood_min=0.0182
+Running splice_transformer
+step   12 | splice_boundary=0.9659 splice_specificity_brain_max=0.9691 splice_specificity_blood_min=0.0153
+Running splice_transformer
+step   13 | splice_boundary=0.9803 splice_specificity_brain_max=0.9812 splice_specificity_blood_min=0.0098
+Running splice_transformer
+step   14 | splice_boundary=0.9761 splice_specificity_brain_max=0.9784 splice_specificity_blood_min=0.0113
+Running splice_transformer
+step   15 | splice_boundary=0.9810 splice_specificity_brain_max=0.9818 splice_specificity_blood_min=0.0093
+Running splice_transformer
+step   16 | splice_boundary=0.9778 splice_specificity_brain_max=0.9792 splice_specificity_blood_min=0.0108
+step   17 | splice_boundary=0.9778 splice_specificity_brain_max=0.9792 splice_specificity_blood_min=0.0108
+step   18 | splice_boundary=0.9778 splice_specificity_brain_max=0.9792 splice_specificity_blood_min=0.0108
+Running splice_transformer
+step   19 | splice_boundary=0.9788 splice_specificity_brain_max=0.9803 splice_specificity_blood_min=0.0101
+step   20 | splice_boundary=0.9788 splice_specificity_brain_max=0.9803 splice_specificity_blood_min=0.0101
+Running splice_transformer
+step   21 | splice_boundary=0.9795 splice_specificity_brain_max=0.9803 splice_specificity_blood_min=0.0096
+Running splice_transformer
+step   22 | splice_boundary=0.9762 splice_specificity_brain_max=0.9786 splice_specificity_blood_min=0.0113
+Running splice_transformer
+step   23 | splice_boundary=0.9755 splice_specificity_brain_max=0.9772 splice_specificity_blood_min=0.0120
+Running splice_transformer
+step   24 | splice_boundary=0.9792 splice_specificity_brain_max=0.9798 splice_specificity_blood_min=0.0104
+step   25 | splice_boundary=0.9792 splice_specificity_brain_max=0.9798 splice_specificity_blood_min=0.0104
+step   26 | splice_boundary=0.9792 splice_specificity_brain_max=0.9798 splice_specificity_blood_min=0.0104
+Running splice_transformer
+step   27 | splice_boundary=0.9767 splice_specificity_brain_max=0.9785 splice_specificity_blood_min=0.0115
+Running splice_transformer
+step   28 | splice_boundary=0.9817 splice_specificity_brain_max=0.9822 splice_specificity_blood_min=0.0092
+Running splice_transformer
+step   29 | splice_boundary=0.9747 splice_specificity_brain_max=0.9767 splice_specificity_blood_min=0.0118
+step   30 | splice_boundary=0.9747 splice_specificity_brain_max=0.9767 splice_specificity_blood_min=0.0118
+Running splice_transformer
+step   31 | splice_boundary=0.9746 splice_specificity_brain_max=0.9755 splice_specificity_blood_min=0.0132
+Running splice_transformer
+step   32 | splice_boundary=0.9744 splice_specificity_brain_max=0.9769 splice_specificity_blood_min=0.0130
+Running splice_transformer
+step   33 | splice_boundary=0.9689 splice_specificity_brain_max=0.9718 splice_specificity_blood_min=0.0152
+step   34 | splice_boundary=0.9689 splice_specificity_brain_max=0.9718 splice_specificity_blood_min=0.0152
+Running splice_transformer
+step   35 | splice_boundary=0.9823 splice_specificity_brain_max=0.9826 splice_specificity_blood_min=0.0094
+Running splice_transformer
+step   36 | splice_boundary=0.9748 splice_specificity_brain_max=0.9767 splice_specificity_blood_min=0.0126
+Running splice_transformer
+step   37 | splice_boundary=0.9787 splice_specificity_brain_max=0.9780 splice_specificity_blood_min=0.0118
+Running splice_transformer
+step   38 | splice_boundary=0.9796 splice_specificity_brain_max=0.9790 splice_specificity_blood_min=0.0107
+Running splice_transformer
+step   39 | splice_boundary=0.9779 splice_specificity_brain_max=0.9771 splice_specificity_blood_min=0.0125
+Running splice_transformer
+step   40 | splice_boundary=0.9822 splice_specificity_brain_max=0.9829 splice_specificity_blood_min=0.0093
+step   41 | splice_boundary=0.9822 splice_specificity_brain_max=0.9829 splice_specificity_blood_min=0.0093
+Running splice_transformer
+step   42 | splice_boundary=0.9765 splice_specificity_brain_max=0.9782 splice_specificity_blood_min=0.0126
+Running splice_transformer
+step   43 | splice_boundary=0.9774 splice_specificity_brain_max=0.9795 splice_specificity_blood_min=0.0118
+Running splice_transformer
+step   44 | splice_boundary=0.9778 splice_specificity_brain_max=0.9798 splice_specificity_blood_min=0.0115
+Running splice_transformer
+step   45 | splice_boundary=0.9821 splice_specificity_brain_max=0.9833 splice_specificity_blood_min=0.0093
+Running splice_transformer
+step   46 | splice_boundary=0.9838 splice_specificity_brain_max=0.9841 splice_specificity_blood_min=0.0088
+step   47 | splice_boundary=0.9838 splice_specificity_brain_max=0.9841 splice_specificity_blood_min=0.0088
+Running splice_transformer
+step   48 | splice_boundary=0.9885 splice_specificity_brain_max=0.9877 splice_specificity_blood_min=0.0069
+Running splice_transformer
+step   49 | splice_boundary=0.9878 splice_specificity_brain_max=0.9863 splice_specificity_blood_min=0.0077
+Running splice_transformer
+step   50 | splice_boundary=0.9913 splice_specificity_brain_max=0.9904 splice_specificity_blood_min=0.0055
+step   51 | splice_boundary=0.9913 splice_specificity_brain_max=0.9904 splice_specificity_blood_min=0.0055
+Running splice_transformer
+step   52 | splice_boundary=0.9914 splice_specificity_brain_max=0.9911 splice_specificity_blood_min=0.0048
+Running splice_transformer
+step   53 | splice_boundary=0.9916 splice_specificity_brain_max=0.9909 splice_specificity_blood_min=0.0051
+step   54 | splice_boundary=0.9916 splice_specificity_brain_max=0.9909 splice_specificity_blood_min=0.0051
+Running splice_transformer
+step   55 | splice_boundary=0.9913 splice_specificity_brain_max=0.9905 splice_specificity_blood_min=0.0055
+Running splice_transformer
+step   56 | splice_boundary=0.9889 splice_specificity_brain_max=0.9890 splice_specificity_blood_min=0.0060
+step   57 | splice_boundary=0.9889 splice_specificity_brain_max=0.9890 splice_specificity_blood_min=0.0060
+step   58 | splice_boundary=0.9889 splice_specificity_brain_max=0.9890 splice_specificity_blood_min=0.0060
+Running splice_transformer
+step   59 | splice_boundary=0.9899 splice_specificity_brain_max=0.9904 splice_specificity_blood_min=0.0056
+step   60 | splice_boundary=0.9899 splice_specificity_brain_max=0.9904 splice_specificity_blood_min=0.0056
+Running splice_transformer
+step   61 | splice_boundary=0.9855 splice_specificity_brain_max=0.9867 splice_specificity_blood_min=0.0076
+Running splice_transformer
+step   62 | splice_boundary=0.9832 splice_specificity_brain_max=0.9848 splice_specificity_blood_min=0.0091
+Running splice_transformer
+step   63 | splice_boundary=0.9875 splice_specificity_brain_max=0.9878 splice_specificity_blood_min=0.0069
+Running splice_transformer
+step   64 | splice_boundary=0.9872 splice_specificity_brain_max=0.9882 splice_specificity_blood_min=0.0069
+step   65 | splice_boundary=0.9872 splice_specificity_brain_max=0.9882 splice_specificity_blood_min=0.0069
+step   66 | splice_boundary=0.9872 splice_specificity_brain_max=0.9882 splice_specificity_blood_min=0.0069
+step   67 | splice_boundary=0.9872 splice_specificity_brain_max=0.9882 splice_specificity_blood_min=0.0069
+Running splice_transformer
+step   68 | splice_boundary=0.9869 splice_specificity_brain_max=0.9879 splice_specificity_blood_min=0.0070
+Running splice_transformer
+step   69 | splice_boundary=0.9843 splice_specificity_brain_max=0.9850 splice_specificity_blood_min=0.0081
+Running splice_transformer
+step   70 | splice_boundary=0.9824 splice_specificity_brain_max=0.9839 splice_specificity_blood_min=0.0092
+Running splice_transformer
+step   71 | splice_boundary=0.9846 splice_specificity_brain_max=0.9867 splice_specificity_blood_min=0.0076
+step   72 | splice_boundary=0.9846 splice_specificity_brain_max=0.9867 splice_specificity_blood_min=0.0076
+Running splice_transformer
+step   73 | splice_boundary=0.9836 splice_specificity_brain_max=0.9859 splice_specificity_blood_min=0.0081
+Running splice_transformer
+step   74 | splice_boundary=0.9846 splice_specificity_brain_max=0.9865 splice_specificity_blood_min=0.0078
+Running splice_transformer
+step   75 | splice_boundary=0.9845 splice_specificity_brain_max=0.9865 splice_specificity_blood_min=0.0077
+Running splice_transformer
+step   76 | splice_boundary=0.9839 splice_specificity_brain_max=0.9861 splice_specificity_blood_min=0.0079
+Running splice_transformer
+step   77 | splice_boundary=0.9812 splice_specificity_brain_max=0.9840 splice_specificity_blood_min=0.0091
+Running splice_transformer
+step   78 | splice_boundary=0.9830 splice_specificity_brain_max=0.9851 splice_specificity_blood_min=0.0081
+Running splice_transformer
+step   79 | splice_boundary=0.9830 splice_specificity_brain_max=0.9852 splice_specificity_blood_min=0.0077
+Running splice_transformer
+step   80 | splice_boundary=0.9783 splice_specificity_brain_max=0.9815 splice_specificity_blood_min=0.0094
+Running splice_transformer
+step   81 | splice_boundary=0.9818 splice_specificity_brain_max=0.9842 splice_specificity_blood_min=0.0085
+Running splice_transformer
+step   82 | splice_boundary=0.9781 splice_specificity_brain_max=0.9816 splice_specificity_blood_min=0.0099
+Running splice_transformer
+step   83 | splice_boundary=0.9780 splice_specificity_brain_max=0.9811 splice_specificity_blood_min=0.0097
+Running splice_transformer
+step   84 | splice_boundary=0.9777 splice_specificity_brain_max=0.9811 splice_specificity_blood_min=0.0100
+Running splice_transformer
+step   85 | splice_boundary=0.9774 splice_specificity_brain_max=0.9812 splice_specificity_blood_min=0.0097
+Running splice_transformer
+step   86 | splice_boundary=0.9808 splice_specificity_brain_max=0.9825 splice_specificity_blood_min=0.0088
+Running splice_transformer
+step   87 | splice_boundary=0.9624 splice_specificity_brain_max=0.9682 splice_specificity_blood_min=0.0165
+Running splice_transformer
+step   88 | splice_boundary=0.9301 splice_specificity_brain_max=0.9457 splice_specificity_blood_min=0.0265
+Running splice_transformer
+step   89 | splice_boundary=0.9329 splice_specificity_brain_max=0.9501 splice_specificity_blood_min=0.0261
+Running splice_transformer
+step   90 | splice_boundary=0.9241 splice_specificity_brain_max=0.9411 splice_specificity_blood_min=0.0306
+Running splice_transformer
+step   91 | splice_boundary=0.9254 splice_specificity_brain_max=0.9411 splice_specificity_blood_min=0.0319
+Running splice_transformer
+step   92 | splice_boundary=0.9352 splice_specificity_brain_max=0.9496 splice_specificity_blood_min=0.0246
+Running splice_transformer
+step   93 | splice_boundary=0.9336 splice_specificity_brain_max=0.9495 splice_specificity_blood_min=0.0246
+Running splice_transformer
+step   94 | splice_boundary=0.9410 splice_specificity_brain_max=0.9489 splice_specificity_blood_min=0.0272
+step   95 | splice_boundary=0.9410 splice_specificity_brain_max=0.9489 splice_specificity_blood_min=0.0272
+Running splice_transformer
+step   96 | splice_boundary=0.9568 splice_specificity_brain_max=0.9652 splice_specificity_blood_min=0.0181
+step   97 | splice_boundary=0.9410 splice_specificity_brain_max=0.9489 splice_specificity_blood_min=0.0272
+Running splice_transformer
+step   98 | splice_boundary=0.9278 splice_specificity_brain_max=0.9492 splice_specificity_blood_min=0.0254
+Running splice_transformer
+step   99 | splice_boundary=0.9246 splice_specificity_brain_max=0.9421 splice_specificity_blood_min=0.0299
+Running splice_transformer
+step  100 | splice_boundary=0.9189 splice_specificity_brain_max=0.9351 splice_specificity_blood_min=0.0300
+step  101 | splice_boundary=0.9189 splice_specificity_brain_max=0.9351 splice_specificity_blood_min=0.0300
+Running splice_transformer
+step  102 | splice_boundary=0.9118 splice_specificity_brain_max=0.9382 splice_specificity_blood_min=0.0300
+Running splice_transformer
+step  103 | splice_boundary=0.9059 splice_specificity_brain_max=0.9394 splice_specificity_blood_min=0.0306
+step  104 | splice_boundary=0.9059 splice_specificity_brain_max=0.9394 splice_specificity_blood_min=0.0306
+Running splice_transformer
+step  105 | splice_boundary=0.9043 splice_specificity_brain_max=0.9365 splice_specificity_blood_min=0.0326
+step  106 | splice_boundary=0.9043 splice_specificity_brain_max=0.9365 splice_specificity_blood_min=0.0326
+Running splice_transformer
+step  107 | splice_boundary=0.8941 splice_specificity_brain_max=0.9330 splice_specificity_blood_min=0.0356
+Running splice_transformer
+step  108 | splice_boundary=0.9170 splice_specificity_brain_max=0.9426 splice_specificity_blood_min=0.0288
+step  109 | splice_boundary=0.9170 splice_specificity_brain_max=0.9426 splice_specificity_blood_min=0.0288
+Running splice_transformer
+step  110 | splice_boundary=0.9179 splice_specificity_brain_max=0.9429 splice_specificity_blood_min=0.0284
+Running splice_transformer
+step  111 | splice_boundary=0.9337 splice_specificity_brain_max=0.9514 splice_specificity_blood_min=0.0252
+Running splice_transformer
+step  112 | splice_boundary=0.9280 splice_specificity_brain_max=0.9478 splice_specificity_blood_min=0.0271
+Running splice_transformer
+step  113 | splice_boundary=0.9461 splice_specificity_brain_max=0.9592 splice_specificity_blood_min=0.0222
+Running splice_transformer
+step  114 | splice_boundary=0.9517 splice_specificity_brain_max=0.9636 splice_specificity_blood_min=0.0198
+Running splice_transformer
+step  115 | splice_boundary=0.9618 splice_specificity_brain_max=0.9690 splice_specificity_blood_min=0.0167
+Running splice_transformer
+step  116 | splice_boundary=0.9575 splice_specificity_brain_max=0.9618 splice_specificity_blood_min=0.0199
+Running splice_transformer
+step  117 | splice_boundary=0.9528 splice_specificity_brain_max=0.9581 splice_specificity_blood_min=0.0202
+Running splice_transformer
+step  118 | splice_boundary=0.9602 splice_specificity_brain_max=0.9687 splice_specificity_blood_min=0.0159
+Running splice_transformer
+step  119 | splice_boundary=0.9666 splice_specificity_brain_max=0.9721 splice_specificity_blood_min=0.0143
+Running splice_transformer
+step  120 | splice_boundary=0.9643 splice_specificity_brain_max=0.9701 splice_specificity_blood_min=0.0155
+Running splice_transformer
+step  121 | splice_boundary=0.9669 splice_specificity_brain_max=0.9719 splice_specificity_blood_min=0.0148
+step  122 | splice_boundary=0.9669 splice_specificity_brain_max=0.9719 splice_specificity_blood_min=0.0148
+Running splice_transformer
+step  123 | splice_boundary=0.9499 splice_specificity_brain_max=0.9607 splice_specificity_blood_min=0.0207
+step  124 | splice_boundary=0.9499 splice_specificity_brain_max=0.9607 splice_specificity_blood_min=0.0207
+Running splice_transformer
+step  125 | splice_boundary=0.9569 splice_specificity_brain_max=0.9630 splice_specificity_blood_min=0.0195
+Running splice_transformer
+step  126 | splice_boundary=0.9776 splice_specificity_brain_max=0.9788 splice_specificity_blood_min=0.0111
+Running splice_transformer
+step  127 | splice_boundary=0.9750 splice_specificity_brain_max=0.9769 splice_specificity_blood_min=0.0123
+Running splice_transformer
+step  128 | splice_boundary=0.9705 splice_specificity_brain_max=0.9736 splice_specificity_blood_min=0.0143
+Running splice_transformer
+step  129 | splice_boundary=0.9453 splice_specificity_brain_max=0.9571 splice_specificity_blood_min=0.0214
+Running splice_transformer
+step  130 | splice_boundary=0.9694 splice_specificity_brain_max=0.9723 splice_specificity_blood_min=0.0141
+step  131 | splice_boundary=0.9694 splice_specificity_brain_max=0.9723 splice_specificity_blood_min=0.0141
+step  132 | splice_boundary=0.9694 splice_specificity_brain_max=0.9723 splice_specificity_blood_min=0.0141
+Running splice_transformer
+step  133 | splice_boundary=0.9652 splice_specificity_brain_max=0.9689 splice_specificity_blood_min=0.0160
+Running splice_transformer
+step  134 | splice_boundary=0.9682 splice_specificity_brain_max=0.9713 splice_specificity_blood_min=0.0152
+Running splice_transformer
+step  135 | splice_boundary=0.9690 splice_specificity_brain_max=0.9700 splice_specificity_blood_min=0.0156
+Running splice_transformer
+step  136 | splice_boundary=0.9803 splice_specificity_brain_max=0.9805 splice_specificity_blood_min=0.0098
+Running splice_transformer
+step  137 | splice_boundary=0.9834 splice_specificity_brain_max=0.9836 splice_specificity_blood_min=0.0083
+Running splice_transformer
+step  138 | splice_boundary=0.9858 splice_specificity_brain_max=0.9858 splice_specificity_blood_min=0.0072
+step  139 | splice_boundary=0.9858 splice_specificity_brain_max=0.9858 splice_specificity_blood_min=0.0072
+Running splice_transformer
+step  140 | splice_boundary=0.9806 splice_specificity_brain_max=0.9803 splice_specificity_blood_min=0.0097
+step  141 | splice_boundary=0.9806 splice_specificity_brain_max=0.9803 splice_specificity_blood_min=0.0097
+Running splice_transformer
+step  142 | splice_boundary=0.9874 splice_specificity_brain_max=0.9873 splice_specificity_blood_min=0.0064
+Running splice_transformer
+step  143 | splice_boundary=0.9889 splice_specificity_brain_max=0.9890 splice_specificity_blood_min=0.0056
+step  144 | splice_boundary=0.9889 splice_specificity_brain_max=0.9890 splice_specificity_blood_min=0.0056
+Running splice_transformer
+step  145 | splice_boundary=0.9892 splice_specificity_brain_max=0.9893 splice_specificity_blood_min=0.0055
+Running splice_transformer
+step  146 | splice_boundary=0.9879 splice_specificity_brain_max=0.9881 splice_specificity_blood_min=0.0061
+Running splice_transformer
+step  147 | splice_boundary=0.9815 splice_specificity_brain_max=0.9813 splice_specificity_blood_min=0.0095
+Running splice_transformer
+step  148 | splice_boundary=0.9788 splice_specificity_brain_max=0.9790 splice_specificity_blood_min=0.0113
+Running splice_transformer
+step  149 | splice_boundary=0.8789 splice_specificity_brain_max=0.9101 splice_specificity_blood_min=0.0476
+Running splice_transformer
+step  150 | splice_boundary=0.8770 splice_specificity_brain_max=0.9088 splice_specificity_blood_min=0.0499
+Running splice_transformer
+step  151 | splice_boundary=0.8592 splice_specificity_brain_max=0.8897 splice_specificity_blood_min=0.0604
+step  152 | splice_boundary=0.8592 splice_specificity_brain_max=0.8897 splice_specificity_blood_min=0.0604
+Running splice_transformer
+step  153 | splice_boundary=0.8285 splice_specificity_brain_max=0.8728 splice_specificity_blood_min=0.0683
+Running splice_transformer
+step  154 | splice_boundary=0.8177 splice_specificity_brain_max=0.8651 splice_specificity_blood_min=0.0728
+Running splice_transformer
+step  155 | splice_boundary=0.8500 splice_specificity_brain_max=0.8888 splice_specificity_blood_min=0.0605
+Running splice_transformer
+step  156 | splice_boundary=0.8156 splice_specificity_brain_max=0.8612 splice_specificity_blood_min=0.0755
+Running splice_transformer
+step  157 | splice_boundary=0.7848 splice_specificity_brain_max=0.8535 splice_specificity_blood_min=0.0775
+Running splice_transformer
+step  158 | splice_boundary=0.8703 splice_specificity_brain_max=0.9082 splice_specificity_blood_min=0.0489
+Running splice_transformer
+step  159 | splice_boundary=0.8656 splice_specificity_brain_max=0.9019 splice_specificity_blood_min=0.0530
+Running splice_transformer
+step  160 | splice_boundary=0.8453 splice_specificity_brain_max=0.8870 splice_specificity_blood_min=0.0601
+Running splice_transformer
+step  161 | splice_boundary=0.8960 splice_specificity_brain_max=0.9167 splice_specificity_blood_min=0.0438
+step  162 | splice_boundary=0.8453 splice_specificity_brain_max=0.8870 splice_specificity_blood_min=0.0601
+Running splice_transformer
+step  163 | splice_boundary=0.8231 splice_specificity_brain_max=0.8762 splice_specificity_blood_min=0.0634
+Running splice_transformer
+step  164 | splice_boundary=0.8075 splice_specificity_brain_max=0.8694 splice_specificity_blood_min=0.0688
+Running splice_transformer
+step  165 | splice_boundary=0.8804 splice_specificity_brain_max=0.9114 splice_specificity_blood_min=0.0486
+Running splice_transformer
+step  166 | splice_boundary=0.8907 splice_specificity_brain_max=0.9150 splice_specificity_blood_min=0.0455
+Running splice_transformer
+step  167 | splice_boundary=0.8933 splice_specificity_brain_max=0.9185 splice_specificity_blood_min=0.0451
+Running splice_transformer
+step  168 | splice_boundary=0.8962 splice_specificity_brain_max=0.9184 splice_specificity_blood_min=0.0439
+Running splice_transformer
+step  169 | splice_boundary=0.8953 splice_specificity_brain_max=0.9172 splice_specificity_blood_min=0.0433
+Running splice_transformer
+step  170 | splice_boundary=0.8823 splice_specificity_brain_max=0.9133 splice_specificity_blood_min=0.0470
+Running splice_transformer
+step  171 | splice_boundary=0.8940 splice_specificity_brain_max=0.9182 splice_specificity_blood_min=0.0439
+step  172 | splice_boundary=0.8823 splice_specificity_brain_max=0.9133 splice_specificity_blood_min=0.0470
+Running splice_transformer
+step  173 | splice_boundary=0.8146 splice_specificity_brain_max=0.8768 splice_specificity_blood_min=0.0670
+Running splice_transformer
+step  174 | splice_boundary=0.6972 splice_specificity_brain_max=0.8357 splice_specificity_blood_min=0.0822
+step  175 | splice_boundary=0.6972 splice_specificity_brain_max=0.8357 splice_specificity_blood_min=0.0822
+Running splice_transformer
+step  176 | splice_boundary=0.7366 splice_specificity_brain_max=0.8441 splice_specificity_blood_min=0.0801
+Running splice_transformer
+step  177 | splice_boundary=0.7195 splice_specificity_brain_max=0.8417 splice_specificity_blood_min=0.0817
+Running splice_transformer
+step  178 | splice_boundary=0.7087 splice_specificity_brain_max=0.8374 splice_specificity_blood_min=0.0844
+Running splice_transformer
+step  179 | splice_boundary=0.7192 splice_specificity_brain_max=0.8405 splice_specificity_blood_min=0.0802
+Running splice_transformer
+step  180 | splice_boundary=0.7471 splice_specificity_brain_max=0.8451 splice_specificity_blood_min=0.0855
+Running splice_transformer
+step  181 | splice_boundary=0.6540 splice_specificity_brain_max=0.8029 splice_specificity_blood_min=0.1030
+Running splice_transformer
+step  182 | splice_boundary=0.7438 splice_specificity_brain_max=0.8493 splice_specificity_blood_min=0.0824
+Running splice_transformer
+step  183 | splice_boundary=0.6931 splice_specificity_brain_max=0.8189 splice_specificity_blood_min=0.0950
+step  184 | splice_boundary=0.6540 splice_specificity_brain_max=0.8029 splice_specificity_blood_min=0.1030
+step  185 | splice_boundary=0.6540 splice_specificity_brain_max=0.8029 splice_specificity_blood_min=0.1030
+Running splice_transformer
+step  186 | splice_boundary=0.6456 splice_specificity_brain_max=0.7994 splice_specificity_blood_min=0.1037
+step  187 | splice_boundary=0.6456 splice_specificity_brain_max=0.7994 splice_specificity_blood_min=0.1037
+Running splice_transformer
+step  188 | splice_boundary=0.6885 splice_specificity_brain_max=0.8321 splice_specificity_blood_min=0.0867
+Running splice_transformer
+step  189 | splice_boundary=0.6831 splice_specificity_brain_max=0.8315 splice_specificity_blood_min=0.0877
+step  190 | splice_boundary=0.6831 splice_specificity_brain_max=0.8315 splice_specificity_blood_min=0.0877
+Running splice_transformer
+step  191 | splice_boundary=0.6474 splice_specificity_brain_max=0.8169 splice_specificity_blood_min=0.0965
+Running splice_transformer
+step  192 | splice_boundary=0.6721 splice_specificity_brain_max=0.8236 splice_specificity_blood_min=0.0913
+Running splice_transformer
+step  193 | splice_boundary=0.6597 splice_specificity_brain_max=0.8193 splice_specificity_blood_min=0.0927
+step  194 | splice_boundary=0.6597 splice_specificity_brain_max=0.8193 splice_specificity_blood_min=0.0927
+Running splice_transformer
+step  195 | splice_boundary=0.6362 splice_specificity_brain_max=0.7996 splice_specificity_blood_min=0.1083
+Running splice_transformer
+step  196 | splice_boundary=0.6115 splice_specificity_brain_max=0.8090 splice_specificity_blood_min=0.1036
+step  197 | splice_boundary=0.6115 splice_specificity_brain_max=0.8090 splice_specificity_blood_min=0.1036
+Running splice_transformer
+step  198 | splice_boundary=0.6582 splice_specificity_brain_max=0.8136 splice_specificity_blood_min=0.0988
+Running splice_transformer
+step  199 | splice_boundary=0.6920 splice_specificity_brain_max=0.8238 splice_specificity_blood_min=0.0947
+step  200 | splice_boundary=0.6920 splice_specificity_brain_max=0.8238 splice_specificity_blood_min=0.0947
+Running splice_transformer
+step  201 | splice_boundary=0.7054 splice_specificity_brain_max=0.8345 splice_specificity_blood_min=0.0902
+Running splice_transformer
+step  202 | splice_boundary=0.6727 splice_specificity_brain_max=0.8279 splice_specificity_blood_min=0.0916
+Running splice_transformer
+step  203 | splice_boundary=0.6732 splice_specificity_brain_max=0.8234 splice_specificity_blood_min=0.0934
+Running splice_transformer
+step  204 | splice_boundary=0.6887 splice_specificity_brain_max=0.8399 splice_specificity_blood_min=0.0887
+Running splice_transformer
+step  205 | splice_boundary=0.3624 splice_specificity_brain_max=0.7121 splice_specificity_blood_min=0.1443
+Running splice_transformer
+step  206 | splice_boundary=0.3622 splice_specificity_brain_max=0.7036 splice_specificity_blood_min=0.1413
+Running splice_transformer
+step  207 | splice_boundary=0.3545 splice_specificity_brain_max=0.6948 splice_specificity_blood_min=0.1416
+Running splice_transformer
+step  208 | splice_boundary=0.3776 splice_specificity_brain_max=0.7213 splice_specificity_blood_min=0.1274
+step  209 | splice_boundary=0.3776 splice_specificity_brain_max=0.7213 splice_specificity_blood_min=0.1274
+Running splice_transformer
+step  210 | splice_boundary=0.3889 splice_specificity_brain_max=0.7328 splice_specificity_blood_min=0.1257
+Running splice_transformer
+step  211 | splice_boundary=0.3275 splice_specificity_brain_max=0.6982 splice_specificity_blood_min=0.1501
+Running splice_transformer
+step  212 | splice_boundary=0.3264 splice_specificity_brain_max=0.6906 splice_specificity_blood_min=0.1468
+Running splice_transformer
+step  213 | splice_boundary=0.3394 splice_specificity_brain_max=0.7062 splice_specificity_blood_min=0.1414
+step  214 | splice_boundary=0.3394 splice_specificity_brain_max=0.7062 splice_specificity_blood_min=0.1414
+step  215 | splice_boundary=0.3394 splice_specificity_brain_max=0.7062 splice_specificity_blood_min=0.1414
+Running splice_transformer
+step  216 | splice_boundary=0.3176 splice_specificity_brain_max=0.6896 splice_specificity_blood_min=0.1488
+step  217 | splice_boundary=0.3176 splice_specificity_brain_max=0.6896 splice_specificity_blood_min=0.1488
+Running splice_transformer
+step  218 | splice_boundary=0.3254 splice_specificity_brain_max=0.6955 splice_specificity_blood_min=0.1449
+step  219 | splice_boundary=0.3254 splice_specificity_brain_max=0.6955 splice_specificity_blood_min=0.1449
+Running splice_transformer
+step  220 | splice_boundary=0.3283 splice_specificity_brain_max=0.7021 splice_specificity_blood_min=0.1456
+step  221 | splice_boundary=0.3254 splice_specificity_brain_max=0.6955 splice_specificity_blood_min=0.1449
+step  222 | splice_boundary=0.3254 splice_specificity_brain_max=0.6955 splice_specificity_blood_min=0.1449
+Running splice_transformer
+step  223 | splice_boundary=0.3372 splice_specificity_brain_max=0.7012 splice_specificity_blood_min=0.1455
+step  224 | splice_boundary=0.3372 splice_specificity_brain_max=0.7012 splice_specificity_blood_min=0.1455
+Running splice_transformer
+step  225 | splice_boundary=0.3350 splice_specificity_brain_max=0.7014 splice_specificity_blood_min=0.1448
+Running splice_transformer
+step  226 | splice_boundary=0.3333 splice_specificity_brain_max=0.6960 splice_specificity_blood_min=0.1453
+Running splice_transformer
+step  227 | splice_boundary=0.3476 splice_specificity_brain_max=0.7096 splice_specificity_blood_min=0.1444
+Running splice_transformer
+step  228 | splice_boundary=0.3369 splice_specificity_brain_max=0.7040 splice_specificity_blood_min=0.1410
+step  229 | splice_boundary=0.3369 splice_specificity_brain_max=0.7040 splice_specificity_blood_min=0.1410
+Running splice_transformer
+step  230 | splice_boundary=0.2828 splice_specificity_brain_max=0.6898 splice_specificity_blood_min=0.1594
+Running splice_transformer
+step  231 | splice_boundary=0.2724 splice_specificity_brain_max=0.6652 splice_specificity_blood_min=0.1556
+Running splice_transformer
+step  232 | splice_boundary=0.2924 splice_specificity_brain_max=0.6850 splice_specificity_blood_min=0.1508
+Running splice_transformer
+step  233 | splice_boundary=0.2568 splice_specificity_brain_max=0.6664 splice_specificity_blood_min=0.1512
+step  234 | splice_boundary=0.2568 splice_specificity_brain_max=0.6664 splice_specificity_blood_min=0.1512
+Running splice_transformer
+step  235 | splice_boundary=0.2602 splice_specificity_brain_max=0.6719 splice_specificity_blood_min=0.1469
+Running splice_transformer
+step  236 | splice_boundary=0.2440 splice_specificity_brain_max=0.6563 splice_specificity_blood_min=0.1586
+Running splice_transformer
+step  237 | splice_boundary=0.2835 splice_specificity_brain_max=0.6679 splice_specificity_blood_min=0.1519
+step  238 | splice_boundary=0.2440 splice_specificity_brain_max=0.6563 splice_specificity_blood_min=0.1586
+step  239 | splice_boundary=0.2440 splice_specificity_brain_max=0.6563 splice_specificity_blood_min=0.1586
+Running splice_transformer
+step  240 | splice_boundary=0.2481 splice_specificity_brain_max=0.6667 splice_specificity_blood_min=0.1532
+Running splice_transformer
+step  241 | splice_boundary=0.2529 splice_specificity_brain_max=0.6686 splice_specificity_blood_min=0.1529
+Running splice_transformer
+step  242 | splice_boundary=0.2494 splice_specificity_brain_max=0.6404 splice_specificity_blood_min=0.1673
+Running splice_transformer
+step  243 | splice_boundary=0.2489 splice_specificity_brain_max=0.6589 splice_specificity_blood_min=0.1570
+Running splice_transformer
+step  244 | splice_boundary=0.2232 splice_specificity_brain_max=0.6402 splice_specificity_blood_min=0.1632
+Running splice_transformer
+step  245 | splice_boundary=0.2281 splice_specificity_brain_max=0.6576 splice_specificity_blood_min=0.1573
+Running splice_transformer
+step  246 | splice_boundary=0.2121 splice_specificity_brain_max=0.6475 splice_specificity_blood_min=0.1572
+step  247 | splice_boundary=0.2121 splice_specificity_brain_max=0.6475 splice_specificity_blood_min=0.1572
+Running splice_transformer
+step  248 | splice_boundary=0.1966 splice_specificity_brain_max=0.6363 splice_specificity_blood_min=0.1601
+Running splice_transformer
+step  249 | splice_boundary=0.2104 splice_specificity_brain_max=0.6459 splice_specificity_blood_min=0.1544
+step  250 | splice_boundary=0.1966 splice_specificity_brain_max=0.6363 splice_specificity_blood_min=0.1601
+Running splice_transformer
+step  251 | splice_boundary=0.2021 splice_specificity_brain_max=0.6434 splice_specificity_blood_min=0.1563
+Running splice_transformer
+step  252 | splice_boundary=0.1939 splice_specificity_brain_max=0.6383 splice_specificity_blood_min=0.1609
+Running splice_transformer
+step  253 | splice_boundary=0.1628 splice_specificity_brain_max=0.6174 splice_specificity_blood_min=0.1690
+step  254 | splice_boundary=0.1628 splice_specificity_brain_max=0.6174 splice_specificity_blood_min=0.1690
+Running splice_transformer
+step  255 | splice_boundary=0.1710 splice_specificity_brain_max=0.6158 splice_specificity_blood_min=0.1686
+Running splice_transformer
+step  256 | splice_boundary=0.1743 splice_specificity_brain_max=0.6168 splice_specificity_blood_min=0.1691
+Running splice_transformer
+step  257 | splice_boundary=0.1605 splice_specificity_brain_max=0.6028 splice_specificity_blood_min=0.1740
+Running splice_transformer
+step  258 | splice_boundary=0.1613 splice_specificity_brain_max=0.6091 splice_specificity_blood_min=0.1729
+Running splice_transformer
+step  259 | splice_boundary=0.1682 splice_specificity_brain_max=0.6347 splice_specificity_blood_min=0.1687
+Running splice_transformer
+step  260 | splice_boundary=0.1609 splice_specificity_brain_max=0.6062 splice_specificity_blood_min=0.1736
+Running splice_transformer
+step  261 | splice_boundary=0.1566 splice_specificity_brain_max=0.6084 splice_specificity_blood_min=0.1734
+Running splice_transformer
+step  262 | splice_boundary=0.1589 splice_specificity_brain_max=0.6028 splice_specificity_blood_min=0.1733
+Running splice_transformer
+step  263 | splice_boundary=0.1684 splice_specificity_brain_max=0.5727 splice_specificity_blood_min=0.1870
+Running splice_transformer
+step  264 | splice_boundary=0.1742 splice_specificity_brain_max=0.6169 splice_specificity_blood_min=0.1687
+Running splice_transformer
+step  265 | splice_boundary=0.1612 splice_specificity_brain_max=0.5664 splice_specificity_blood_min=0.1898
+Running splice_transformer
+step  266 | splice_boundary=0.1651 splice_specificity_brain_max=0.5641 splice_specificity_blood_min=0.1920
+Running splice_transformer
+step  267 | splice_boundary=0.1659 splice_specificity_brain_max=0.5655 splice_specificity_blood_min=0.1891
+step  268 | splice_boundary=0.1659 splice_specificity_brain_max=0.5655 splice_specificity_blood_min=0.1891
+Running splice_transformer
+step  269 | splice_boundary=0.1433 splice_specificity_brain_max=0.5504 splice_specificity_blood_min=0.1939
+Running splice_transformer
+step  270 | splice_boundary=0.1395 splice_specificity_brain_max=0.5364 splice_specificity_blood_min=0.1977
+Running splice_transformer
+step  271 | splice_boundary=0.1242 splice_specificity_brain_max=0.5107 splice_specificity_blood_min=0.2112
+Running splice_transformer
+step  272 | splice_boundary=0.1321 splice_specificity_brain_max=0.5100 splice_specificity_blood_min=0.2121
+Running splice_transformer
+step  273 | splice_boundary=0.1246 splice_specificity_brain_max=0.5086 splice_specificity_blood_min=0.2107
+Running splice_transformer
+step  274 | splice_boundary=0.1286 splice_specificity_brain_max=0.5195 splice_specificity_blood_min=0.2027
+Running splice_transformer
+step  275 | splice_boundary=0.1366 splice_specificity_brain_max=0.5321 splice_specificity_blood_min=0.1992
+Running splice_transformer
+step  276 | splice_boundary=0.1279 splice_specificity_brain_max=0.5077 splice_specificity_blood_min=0.2070
+Running splice_transformer
+step  277 | splice_boundary=0.1241 splice_specificity_brain_max=0.4967 splice_specificity_blood_min=0.2091
+Running splice_transformer
+step  278 | splice_boundary=0.1326 splice_specificity_brain_max=0.5015 splice_specificity_blood_min=0.2068
+Running splice_transformer
+step  279 | splice_boundary=0.1268 splice_specificity_brain_max=0.5017 splice_specificity_blood_min=0.2085
+Running splice_transformer
+step  280 | splice_boundary=0.1122 splice_specificity_brain_max=0.4929 splice_specificity_blood_min=0.2134
+Running splice_transformer
+step  281 | splice_boundary=0.1095 splice_specificity_brain_max=0.4930 splice_specificity_blood_min=0.2142
+Running splice_transformer
+step  282 | splice_boundary=0.1751 splice_specificity_brain_max=0.5520 splice_specificity_blood_min=0.2133
+step  283 | splice_boundary=0.1095 splice_specificity_brain_max=0.4930 splice_specificity_blood_min=0.2142
+step  284 | splice_boundary=0.1095 splice_specificity_brain_max=0.4930 splice_specificity_blood_min=0.2142
+Running splice_transformer
+step  285 | splice_boundary=0.1065 splice_specificity_brain_max=0.4944 splice_specificity_blood_min=0.2145
+Running splice_transformer
+step  286 | splice_boundary=0.1022 splice_specificity_brain_max=0.4962 splice_specificity_blood_min=0.2185
+Running splice_transformer
+step  287 | splice_boundary=0.1152 splice_specificity_brain_max=0.5042 splice_specificity_blood_min=0.2116
+Running splice_transformer
+step  288 | splice_boundary=0.1218 splice_specificity_brain_max=0.5194 splice_specificity_blood_min=0.2101
+Running splice_transformer
+step  289 | splice_boundary=0.1044 splice_specificity_brain_max=0.4995 splice_specificity_blood_min=0.2201
+Running splice_transformer
+step  290 | splice_boundary=0.1019 splice_specificity_brain_max=0.4954 splice_specificity_blood_min=0.2230
+Running splice_transformer
+step  291 | splice_boundary=0.1265 splice_specificity_brain_max=0.5173 splice_specificity_blood_min=0.2088
+Running splice_transformer
+step  292 | splice_boundary=0.1077 splice_specificity_brain_max=0.5060 splice_specificity_blood_min=0.2182
+Running splice_transformer
+step  293 | splice_boundary=0.1143 splice_specificity_brain_max=0.4959 splice_specificity_blood_min=0.2123
+step  294 | splice_boundary=0.1143 splice_specificity_brain_max=0.4959 splice_specificity_blood_min=0.2123
+step  295 | splice_boundary=0.1143 splice_specificity_brain_max=0.4959 splice_specificity_blood_min=0.2123
+Running splice_transformer
+step  296 | splice_boundary=0.1176 splice_specificity_brain_max=0.4930 splice_specificity_blood_min=0.2115
+Running splice_transformer
+step  297 | splice_boundary=0.1146 splice_specificity_brain_max=0.4940 splice_specificity_blood_min=0.2148
+step  298 | splice_boundary=0.1146 splice_specificity_brain_max=0.4940 splice_specificity_blood_min=0.2148
+Running splice_transformer
+step  299 | splice_boundary=0.1099 splice_specificity_brain_max=0.5011 splice_specificity_blood_min=0.2169
+Running splice_transformer
+step  300 | splice_boundary=0.1092 splice_specificity_brain_max=0.5023 splice_specificity_blood_min=0.2124
+step  301 | splice_boundary=0.1092 splice_specificity_brain_max=0.5023 splice_specificity_blood_min=0.2124
+Running splice_transformer
+step  302 | splice_boundary=0.1091 splice_specificity_brain_max=0.5227 splice_specificity_blood_min=0.2088
+Running splice_transformer
+step  303 | splice_boundary=0.1104 splice_specificity_brain_max=0.4984 splice_specificity_blood_min=0.2133
+step  304 | splice_boundary=0.1104 splice_specificity_brain_max=0.4984 splice_specificity_blood_min=0.2133
+Running splice_transformer
+step  305 | splice_boundary=0.1315 splice_specificity_brain_max=0.5196 splice_specificity_blood_min=0.2080
+step  306 | splice_boundary=0.1104 splice_specificity_brain_max=0.4984 splice_specificity_blood_min=0.2133
+Running splice_transformer
+step  307 | splice_boundary=0.1135 splice_specificity_brain_max=0.5061 splice_specificity_blood_min=0.2161
+Running splice_transformer
+step  308 | splice_boundary=0.1175 splice_specificity_brain_max=0.5255 splice_specificity_blood_min=0.2051
+step  309 | splice_boundary=0.1104 splice_specificity_brain_max=0.4984 splice_specificity_blood_min=0.2133
+Running splice_transformer
+step  310 | splice_boundary=0.1171 splice_specificity_brain_max=0.5070 splice_specificity_blood_min=0.2128
+Running splice_transformer
+step  311 | splice_boundary=0.1272 splice_specificity_brain_max=0.5116 splice_specificity_blood_min=0.2115
+Running splice_transformer
+step  312 | splice_boundary=0.1204 splice_specificity_brain_max=0.5025 splice_specificity_blood_min=0.2169
+Running splice_transformer
+step  313 | splice_boundary=0.1286 splice_specificity_brain_max=0.5158 splice_specificity_blood_min=0.2054
+Running splice_transformer
+step  314 | splice_boundary=0.1261 splice_specificity_brain_max=0.5233 splice_specificity_blood_min=0.2042
+Running splice_transformer
+step  315 | splice_boundary=0.1277 splice_specificity_brain_max=0.5477 splice_specificity_blood_min=0.1916
+Running splice_transformer
+step  316 | splice_boundary=0.1232 splice_specificity_brain_max=0.5367 splice_specificity_blood_min=0.1998
+Running splice_transformer
+step  317 | splice_boundary=0.1158 splice_specificity_brain_max=0.5127 splice_specificity_blood_min=0.2120
+Running splice_transformer
+step  318 | splice_boundary=0.1126 splice_specificity_brain_max=0.5093 splice_specificity_blood_min=0.2159
+Running splice_transformer
+step  319 | splice_boundary=0.1073 splice_specificity_brain_max=0.5176 splice_specificity_blood_min=0.2136
+step  320 | splice_boundary=0.1073 splice_specificity_brain_max=0.5176 splice_specificity_blood_min=0.2136
+Running splice_transformer
+step  321 | splice_boundary=0.1230 splice_specificity_brain_max=0.5814 splice_specificity_blood_min=0.1856
+Running splice_transformer
+step  322 | splice_boundary=0.1090 splice_specificity_brain_max=0.5116 splice_specificity_blood_min=0.2109
+step  323 | splice_boundary=0.1090 splice_specificity_brain_max=0.5116 splice_specificity_blood_min=0.2109
+Running splice_transformer
+step  324 | splice_boundary=0.1118 splice_specificity_brain_max=0.5105 splice_specificity_blood_min=0.2052
+Running splice_transformer
+step  325 | splice_boundary=0.1109 splice_specificity_brain_max=0.5073 splice_specificity_blood_min=0.2034
+step  326 | splice_boundary=0.1109 splice_specificity_brain_max=0.5073 splice_specificity_blood_min=0.2034
+step  327 | splice_boundary=0.1109 splice_specificity_brain_max=0.5073 splice_specificity_blood_min=0.2034
+Running splice_transformer
+step  328 | splice_boundary=0.1021 splice_specificity_brain_max=0.5097 splice_specificity_blood_min=0.2133
+Running splice_transformer
+step  329 | splice_boundary=0.1026 splice_specificity_brain_max=0.5172 splice_specificity_blood_min=0.2103
+step  330 | splice_boundary=0.1021 splice_specificity_brain_max=0.5097 splice_specificity_blood_min=0.2133
+Running splice_transformer
+step  331 | splice_boundary=0.0998 splice_specificity_brain_max=0.5179 splice_specificity_blood_min=0.2108
+step  332 | splice_boundary=0.1021 splice_specificity_brain_max=0.5097 splice_specificity_blood_min=0.2133
+Running splice_transformer
+step  333 | splice_boundary=0.0891 splice_specificity_brain_max=0.4807 splice_specificity_blood_min=0.2207
+step  334 | splice_boundary=0.0891 splice_specificity_brain_max=0.4807 splice_specificity_blood_min=0.2207
+Running splice_transformer
+step  335 | splice_boundary=0.0984 splice_specificity_brain_max=0.4958 splice_specificity_blood_min=0.2114
+Running splice_transformer
+step  336 | splice_boundary=0.0810 splice_specificity_brain_max=0.4697 splice_specificity_blood_min=0.2332
+Running splice_transformer
+step  337 | splice_boundary=0.0811 splice_specificity_brain_max=0.4744 splice_specificity_blood_min=0.2319
+Running splice_transformer
+step  338 | splice_boundary=0.0883 splice_specificity_brain_max=0.4924 splice_specificity_blood_min=0.2205
+step  339 | splice_boundary=0.0811 splice_specificity_brain_max=0.4744 splice_specificity_blood_min=0.2319
+Running splice_transformer
+step  340 | splice_boundary=0.0862 splice_specificity_brain_max=0.4910 splice_specificity_blood_min=0.2241
+Running splice_transformer
+step  341 | splice_boundary=0.0791 splice_specificity_brain_max=0.4790 splice_specificity_blood_min=0.2300
+step  342 | splice_boundary=0.0791 splice_specificity_brain_max=0.4790 splice_specificity_blood_min=0.2300
+Running splice_transformer
+step  343 | splice_boundary=0.0704 splice_specificity_brain_max=0.4834 splice_specificity_blood_min=0.2248
+Running splice_transformer
+step  344 | splice_boundary=0.0803 splice_specificity_brain_max=0.5162 splice_specificity_blood_min=0.2071
+step  345 | splice_boundary=0.0704 splice_specificity_brain_max=0.4834 splice_specificity_blood_min=0.2248
+Running splice_transformer
+step  346 | splice_boundary=0.0792 splice_specificity_brain_max=0.5083 splice_specificity_blood_min=0.2180
+Running splice_transformer
+step  347 | splice_boundary=0.0764 splice_specificity_brain_max=0.5011 splice_specificity_blood_min=0.2112
+step  348 | splice_boundary=0.0704 splice_specificity_brain_max=0.4834 splice_specificity_blood_min=0.2248
+Running splice_transformer
+step  349 | splice_boundary=0.0698 splice_specificity_brain_max=0.4763 splice_specificity_blood_min=0.2304
+Running splice_transformer
+step  350 | splice_boundary=0.0727 splice_specificity_brain_max=0.4755 splice_specificity_blood_min=0.2233
+Running splice_transformer
+step  351 | splice_boundary=0.0798 splice_specificity_brain_max=0.4893 splice_specificity_blood_min=0.2180
+Running splice_transformer
+step  352 | splice_boundary=0.0813 splice_specificity_brain_max=0.4975 splice_specificity_blood_min=0.2187
+Running splice_transformer
+step  353 | splice_boundary=0.0721 splice_specificity_brain_max=0.4805 splice_specificity_blood_min=0.2228
+Running splice_transformer
+step  354 | splice_boundary=0.0970 splice_specificity_brain_max=0.5093 splice_specificity_blood_min=0.2044
+Running splice_transformer
+step  355 | splice_boundary=0.0753 splice_specificity_brain_max=0.4831 splice_specificity_blood_min=0.2205
+Running splice_transformer
+step  356 | splice_boundary=0.0877 splice_specificity_brain_max=0.4935 splice_specificity_blood_min=0.2163
+Running splice_transformer
+step  357 | splice_boundary=0.0688 splice_specificity_brain_max=0.4748 splice_specificity_blood_min=0.2300
+step  358 | splice_boundary=0.0688 splice_specificity_brain_max=0.4748 splice_specificity_blood_min=0.2300
+step  359 | splice_boundary=0.0688 splice_specificity_brain_max=0.4748 splice_specificity_blood_min=0.2300
+Running splice_transformer
+step  360 | splice_boundary=0.0704 splice_specificity_brain_max=0.4854 splice_specificity_blood_min=0.2276
+step  361 | splice_boundary=0.0688 splice_specificity_brain_max=0.4748 splice_specificity_blood_min=0.2300
+step  362 | splice_boundary=0.0688 splice_specificity_brain_max=0.4748 splice_specificity_blood_min=0.2300
+Running splice_transformer
+step  363 | splice_boundary=0.0671 splice_specificity_brain_max=0.4714 splice_specificity_blood_min=0.2312
+step  364 | splice_boundary=0.0671 splice_specificity_brain_max=0.4714 splice_specificity_blood_min=0.2312
+Running splice_transformer
+step  365 | splice_boundary=0.0683 splice_specificity_brain_max=0.4693 splice_specificity_blood_min=0.2333
+step  366 | splice_boundary=0.0683 splice_specificity_brain_max=0.4693 splice_specificity_blood_min=0.2333
+Running splice_transformer
+step  367 | splice_boundary=0.0689 splice_specificity_brain_max=0.4697 splice_specificity_blood_min=0.2346
+Running splice_transformer
+step  368 | splice_boundary=0.0836 splice_specificity_brain_max=0.5002 splice_specificity_blood_min=0.2124
+Running splice_transformer
+step  369 | splice_boundary=0.0676 splice_specificity_brain_max=0.4758 splice_specificity_blood_min=0.2339
+Running splice_transformer
+step  370 | splice_boundary=0.0672 splice_specificity_brain_max=0.4628 splice_specificity_blood_min=0.2512
+step  371 | splice_boundary=0.0689 splice_specificity_brain_max=0.4697 splice_specificity_blood_min=0.2346
+Running splice_transformer
+step  372 | splice_boundary=0.0724 splice_specificity_brain_max=0.4719 splice_specificity_blood_min=0.2344
+step  373 | splice_boundary=0.0689 splice_specificity_brain_max=0.4697 splice_specificity_blood_min=0.2346
+Running splice_transformer
+step  374 | splice_boundary=0.0704 splice_specificity_brain_max=0.4790 splice_specificity_blood_min=0.2320
+step  375 | splice_boundary=0.0689 splice_specificity_brain_max=0.4697 splice_specificity_blood_min=0.2346
+step  376 | splice_boundary=0.0689 splice_specificity_brain_max=0.4697 splice_specificity_blood_min=0.2346
+Running splice_transformer
+step  377 | splice_boundary=0.0897 splice_specificity_brain_max=0.5021 splice_specificity_blood_min=0.2181
+Running splice_transformer
+step  378 | splice_boundary=0.0690 splice_specificity_brain_max=0.4733 splice_specificity_blood_min=0.2361
+Running splice_transformer
+step  379 | splice_boundary=0.0690 splice_specificity_brain_max=0.4650 splice_specificity_blood_min=0.2421
+Running splice_transformer
+step  380 | splice_boundary=0.0692 splice_specificity_brain_max=0.4671 splice_specificity_blood_min=0.2410
+Running splice_transformer
+step  381 | splice_boundary=0.0713 splice_specificity_brain_max=0.4734 splice_specificity_blood_min=0.2342
+Running splice_transformer
+step  382 | splice_boundary=0.0792 splice_specificity_brain_max=0.4792 splice_specificity_blood_min=0.2289
+Running splice_transformer
+step  383 | splice_boundary=0.0741 splice_specificity_brain_max=0.4769 splice_specificity_blood_min=0.2211
+Running splice_transformer
+step  384 | splice_boundary=0.0787 splice_specificity_brain_max=0.4579 splice_specificity_blood_min=0.2348
+Running splice_transformer
+step  385 | splice_boundary=0.0757 splice_specificity_brain_max=0.4503 splice_specificity_blood_min=0.2281
+Running splice_transformer
+step  386 | splice_boundary=0.0758 splice_specificity_brain_max=0.4739 splice_specificity_blood_min=0.2184
+Running splice_transformer
+step  387 | splice_boundary=0.0755 splice_specificity_brain_max=0.4331 splice_specificity_blood_min=0.2178
+step  388 | splice_boundary=0.0755 splice_specificity_brain_max=0.4331 splice_specificity_blood_min=0.2178
+Running splice_transformer
+step  389 | splice_boundary=0.0715 splice_specificity_brain_max=0.4403 splice_specificity_blood_min=0.2200
+Running splice_transformer
+step  390 | splice_boundary=0.0756 splice_specificity_brain_max=0.4449 splice_specificity_blood_min=0.2136
+step  391 | splice_boundary=0.0756 splice_specificity_brain_max=0.4449 splice_specificity_blood_min=0.2136
+step  392 | splice_boundary=0.0756 splice_specificity_brain_max=0.4449 splice_specificity_blood_min=0.2136
+Running splice_transformer
+step  393 | splice_boundary=0.0750 splice_specificity_brain_max=0.4471 splice_specificity_blood_min=0.2179
+Running splice_transformer
+step  394 | splice_boundary=0.0811 splice_specificity_brain_max=0.4401 splice_specificity_blood_min=0.2340
+Running splice_transformer
+step  395 | splice_boundary=0.0824 splice_specificity_brain_max=0.4413 splice_specificity_blood_min=0.2412
+Running splice_transformer
+step  396 | splice_boundary=0.0714 splice_specificity_brain_max=0.4535 splice_specificity_blood_min=0.2094
+Running splice_transformer
+step  397 | splice_boundary=0.0805 splice_specificity_brain_max=0.4698 splice_specificity_blood_min=0.2086
+step  398 | splice_boundary=0.0714 splice_specificity_brain_max=0.4535 splice_specificity_blood_min=0.2094
+Running splice_transformer
+step  399 | splice_boundary=0.0818 splice_specificity_brain_max=0.4460 splice_specificity_blood_min=0.2156
+Running splice_transformer
+step  400 | splice_boundary=0.0631 splice_specificity_brain_max=0.4761 splice_specificity_blood_min=0.2136
+Running splice_transformer
+step  401 | splice_boundary=0.0730 splice_specificity_brain_max=0.4585 splice_specificity_blood_min=0.2070
+Running splice_transformer
+step  402 | splice_boundary=0.0728 splice_specificity_brain_max=0.4595 splice_specificity_blood_min=0.2062
+Running splice_transformer
+step  403 | splice_boundary=0.0725 splice_specificity_brain_max=0.4518 splice_specificity_blood_min=0.2096
+Running splice_transformer
+step  404 | splice_boundary=0.0740 splice_specificity_brain_max=0.4508 splice_specificity_blood_min=0.2081
+Running splice_transformer
+step  405 | splice_boundary=0.0754 splice_specificity_brain_max=0.4588 splice_specificity_blood_min=0.2058
+Running splice_transformer
+step  406 | splice_boundary=0.0862 splice_specificity_brain_max=0.4377 splice_specificity_blood_min=0.2359
+Running splice_transformer
+step  407 | splice_boundary=0.0765 splice_specificity_brain_max=0.4472 splice_specificity_blood_min=0.2306
+step  408 | splice_boundary=0.0754 splice_specificity_brain_max=0.4588 splice_specificity_blood_min=0.2058
+Running splice_transformer
+step  409 | splice_boundary=0.0790 splice_specificity_brain_max=0.4416 splice_specificity_blood_min=0.2207
+Running splice_transformer
+step  410 | splice_boundary=0.0817 splice_specificity_brain_max=0.4345 splice_specificity_blood_min=0.2319
+Running splice_transformer
+step  411 | splice_boundary=0.0737 splice_specificity_brain_max=0.4617 splice_specificity_blood_min=0.2052
+Running splice_transformer
+step  412 | splice_boundary=0.0873 splice_specificity_brain_max=0.4890 splice_specificity_blood_min=0.2129
+step  413 | splice_boundary=0.0737 splice_specificity_brain_max=0.4617 splice_specificity_blood_min=0.2052
+Running splice_transformer
+step  414 | splice_boundary=0.0749 splice_specificity_brain_max=0.4615 splice_specificity_blood_min=0.2072
+Running splice_transformer
+step  415 | splice_boundary=0.0906 splice_specificity_brain_max=0.4509 splice_specificity_blood_min=0.2255
+Running splice_transformer
+step  416 | splice_boundary=0.0946 splice_specificity_brain_max=0.4582 splice_specificity_blood_min=0.2256
+Running splice_transformer
+step  417 | splice_boundary=0.0852 splice_specificity_brain_max=0.4628 splice_specificity_blood_min=0.2258
+Running splice_transformer
+step  418 | splice_boundary=0.0884 splice_specificity_brain_max=0.4526 splice_specificity_blood_min=0.2276
+Running splice_transformer
+step  419 | splice_boundary=0.0717 splice_specificity_brain_max=0.4576 splice_specificity_blood_min=0.2108
+step  420 | splice_boundary=0.0717 splice_specificity_brain_max=0.4576 splice_specificity_blood_min=0.2108
+Running splice_transformer
+step  421 | splice_boundary=0.0698 splice_specificity_brain_max=0.4418 splice_specificity_blood_min=0.2171
+Running splice_transformer
+step  422 | splice_boundary=0.0735 splice_specificity_brain_max=0.4285 splice_specificity_blood_min=0.2290
+Running splice_transformer
+step  423 | splice_boundary=0.0756 splice_specificity_brain_max=0.4455 splice_specificity_blood_min=0.2254
+Running splice_transformer
+step  424 | splice_boundary=0.0695 splice_specificity_brain_max=0.4468 splice_specificity_blood_min=0.2185
+Running splice_transformer
+step  425 | splice_boundary=0.0708 splice_specificity_brain_max=0.4353 splice_specificity_blood_min=0.2233
+Running splice_transformer
+step  426 | splice_boundary=0.0729 splice_specificity_brain_max=0.4386 splice_specificity_blood_min=0.2231
+Running splice_transformer
+step  427 | splice_boundary=0.0718 splice_specificity_brain_max=0.4538 splice_specificity_blood_min=0.2143
+step  428 | splice_boundary=0.0698 splice_specificity_brain_max=0.4418 splice_specificity_blood_min=0.2171
+Running splice_transformer
+step  429 | splice_boundary=0.0711 splice_specificity_brain_max=0.4560 splice_specificity_blood_min=0.2099
+Running splice_transformer
+step  430 | splice_boundary=0.0725 splice_specificity_brain_max=0.4471 splice_specificity_blood_min=0.2171
+Running splice_transformer
+step  431 | splice_boundary=0.0690 splice_specificity_brain_max=0.4369 splice_specificity_blood_min=0.2245
+Running splice_transformer
+step  432 | splice_boundary=0.0699 splice_specificity_brain_max=0.4245 splice_specificity_blood_min=0.2274
+Running splice_transformer
+step  433 | splice_boundary=0.5025 splice_specificity_brain_max=0.7207 splice_specificity_blood_min=0.1123
+Running splice_transformer
+step  434 | splice_boundary=0.0727 splice_specificity_brain_max=0.4305 splice_specificity_blood_min=0.2269
+Running splice_transformer
+step  435 | splice_boundary=0.0791 splice_specificity_brain_max=0.4545 splice_specificity_blood_min=0.2139
+step  436 | splice_boundary=0.0699 splice_specificity_brain_max=0.4245 splice_specificity_blood_min=0.2274
+Running splice_transformer
+step  437 | splice_boundary=0.0692 splice_specificity_brain_max=0.4382 splice_specificity_blood_min=0.2170
+Running splice_transformer
+step  438 | splice_boundary=0.0679 splice_specificity_brain_max=0.4155 splice_specificity_blood_min=0.2315
+Running splice_transformer
+step  439 | splice_boundary=0.0759 splice_specificity_brain_max=0.4303 splice_specificity_blood_min=0.2237
+Running splice_transformer
+step  440 | splice_boundary=0.0626 splice_specificity_brain_max=0.4349 splice_specificity_blood_min=0.2270
+Running splice_transformer
+step  441 | splice_boundary=0.0916 splice_specificity_brain_max=0.4354 splice_specificity_blood_min=0.2383
+Running splice_transformer
+step  442 | splice_boundary=0.0659 splice_specificity_brain_max=0.4413 splice_specificity_blood_min=0.2211
+step  443 | splice_boundary=0.0679 splice_specificity_brain_max=0.4155 splice_specificity_blood_min=0.2315
+step  444 | splice_boundary=0.0679 splice_specificity_brain_max=0.4155 splice_specificity_blood_min=0.2315
+Running splice_transformer
+step  445 | splice_boundary=0.0803 splice_specificity_brain_max=0.4249 splice_specificity_blood_min=0.2487
+Running splice_transformer
+step  446 | splice_boundary=0.0645 splice_specificity_brain_max=0.4347 splice_specificity_blood_min=0.2242
+Running splice_transformer
+step  447 | splice_boundary=0.0676 splice_specificity_brain_max=0.4331 splice_specificity_blood_min=0.2201
+Running splice_transformer
+step  448 | splice_boundary=0.0782 splice_specificity_brain_max=0.4059 splice_specificity_blood_min=0.2438
+Running splice_transformer
+step  449 | splice_boundary=0.0691 splice_specificity_brain_max=0.4446 splice_specificity_blood_min=0.2164
+step  450 | splice_boundary=0.0679 splice_specificity_brain_max=0.4155 splice_specificity_blood_min=0.2315
+Running splice_transformer
+step  451 | splice_boundary=0.0712 splice_specificity_brain_max=0.4127 splice_specificity_blood_min=0.2415
+Running splice_transformer
+step  452 | splice_boundary=0.0691 splice_specificity_brain_max=0.4397 splice_specificity_blood_min=0.2189
+Running splice_transformer
+step  453 | splice_boundary=0.0696 splice_specificity_brain_max=0.4326 splice_specificity_blood_min=0.2279
+Running splice_transformer
+step  454 | splice_boundary=0.0738 splice_specificity_brain_max=0.4043 splice_specificity_blood_min=0.2445
+Running splice_transformer
+step  455 | splice_boundary=0.0827 splice_specificity_brain_max=0.4161 splice_specificity_blood_min=0.2395
+Running splice_transformer
+step  456 | splice_boundary=0.0737 splice_specificity_brain_max=0.4188 splice_specificity_blood_min=0.2362
+Running splice_transformer
+step  457 | splice_boundary=0.0872 splice_specificity_brain_max=0.4289 splice_specificity_blood_min=0.2416
+step  458 | splice_boundary=0.0679 splice_specificity_brain_max=0.4155 splice_specificity_blood_min=0.2315
+Running splice_transformer
+step  459 | splice_boundary=0.0628 splice_specificity_brain_max=0.4111 splice_specificity_blood_min=0.2408
+Running splice_transformer
+step  460 | splice_boundary=0.0635 splice_specificity_brain_max=0.4270 splice_specificity_blood_min=0.2226
+Running splice_transformer
+step  461 | splice_boundary=0.0733 splice_specificity_brain_max=0.4493 splice_specificity_blood_min=0.2137
+Running splice_transformer
+step  462 | splice_boundary=0.1161 splice_specificity_brain_max=0.4355 splice_specificity_blood_min=0.2367
+Running splice_transformer
+step  463 | splice_boundary=0.0843 splice_specificity_brain_max=0.4140 splice_specificity_blood_min=0.2487
+step  464 | splice_boundary=0.0635 splice_specificity_brain_max=0.4270 splice_specificity_blood_min=0.2226
+step  465 | splice_boundary=0.0635 splice_specificity_brain_max=0.4270 splice_specificity_blood_min=0.2226
+step  466 | splice_boundary=0.0635 splice_specificity_brain_max=0.4270 splice_specificity_blood_min=0.2226
+step  467 | splice_boundary=0.0635 splice_specificity_brain_max=0.4270 splice_specificity_blood_min=0.2226
+step  468 | splice_boundary=0.0635 splice_specificity_brain_max=0.4270 splice_specificity_blood_min=0.2226
+step  469 | splice_boundary=0.0635 splice_specificity_brain_max=0.4270 splice_specificity_blood_min=0.2226
+step  470 | splice_boundary=0.0635 splice_specificity_brain_max=0.4270 splice_specificity_blood_min=0.2226
+Running splice_transformer
+step  471 | splice_boundary=0.0869 splice_specificity_brain_max=0.4179 splice_specificity_blood_min=0.2425
+Running splice_transformer
+step  472 | splice_boundary=0.0922 splice_specificity_brain_max=0.4184 splice_specificity_blood_min=0.2478
+Running splice_transformer
+step  473 | splice_boundary=0.0689 splice_specificity_brain_max=0.4253 splice_specificity_blood_min=0.2339
+Running splice_transformer
+step  474 | splice_boundary=0.0781 splice_specificity_brain_max=0.4127 splice_specificity_blood_min=0.2452
+Running splice_transformer
+step  475 | splice_boundary=0.0721 splice_specificity_brain_max=0.4213 splice_specificity_blood_min=0.2430
+Running splice_transformer
+step  476 | splice_boundary=0.0686 splice_specificity_brain_max=0.4299 splice_specificity_blood_min=0.2382
+Running splice_transformer
+step  477 | splice_boundary=0.0830 splice_specificity_brain_max=0.4232 splice_specificity_blood_min=0.2426
+Running splice_transformer
+step  478 | splice_boundary=0.0644 splice_specificity_brain_max=0.4190 splice_specificity_blood_min=0.2238
+Running splice_transformer
+step  479 | splice_boundary=0.0600 splice_specificity_brain_max=0.4194 splice_specificity_blood_min=0.2274
+step  480 | splice_boundary=0.0600 splice_specificity_brain_max=0.4194 splice_specificity_blood_min=0.2274
+Running splice_transformer
+step  481 | splice_boundary=0.0733 splice_specificity_brain_max=0.4053 splice_specificity_blood_min=0.2419
+Running splice_transformer
+step  482 | splice_boundary=0.0794 splice_specificity_brain_max=0.3929 splice_specificity_blood_min=0.2534
+step  483 | splice_boundary=0.0600 splice_specificity_brain_max=0.4194 splice_specificity_blood_min=0.2274
+Running splice_transformer
+step  484 | splice_boundary=0.0643 splice_specificity_brain_max=0.4093 splice_specificity_blood_min=0.2422
+step  485 | splice_boundary=0.0794 splice_specificity_brain_max=0.3929 splice_specificity_blood_min=0.2534
+step  486 | splice_boundary=0.0600 splice_specificity_brain_max=0.4194 splice_specificity_blood_min=0.2274
+step  487 | splice_boundary=0.0600 splice_specificity_brain_max=0.4194 splice_specificity_blood_min=0.2274
+Running splice_transformer
+step  488 | splice_boundary=0.0812 splice_specificity_brain_max=0.4124 splice_specificity_blood_min=0.2498
+step  489 | splice_boundary=0.0600 splice_specificity_brain_max=0.4194 splice_specificity_blood_min=0.2274
+Running splice_transformer
+step  490 | splice_boundary=0.0738 splice_specificity_brain_max=0.4011 splice_specificity_blood_min=0.2476
+Running splice_transformer
+step  491 | splice_boundary=0.0634 splice_specificity_brain_max=0.4281 splice_specificity_blood_min=0.2268
+Running splice_transformer
+step  492 | splice_boundary=0.0660 splice_specificity_brain_max=0.4229 splice_specificity_blood_min=0.2225
+Running splice_transformer
+step  493 | splice_boundary=0.0613 splice_specificity_brain_max=0.4230 splice_specificity_blood_min=0.2260
+Running splice_transformer
+step  494 | splice_boundary=0.0620 splice_specificity_brain_max=0.3935 splice_specificity_blood_min=0.2585
+step  495 | splice_boundary=0.0600 splice_specificity_brain_max=0.4194 splice_specificity_blood_min=0.2274
+Running splice_transformer
+step  496 | splice_boundary=0.0653 splice_specificity_brain_max=0.4357 splice_specificity_blood_min=0.2193
+step  497 | splice_boundary=0.0600 splice_specificity_brain_max=0.4194 splice_specificity_blood_min=0.2274
+Running splice_transformer
+step  498 | splice_boundary=0.0688 splice_specificity_brain_max=0.3874 splice_specificity_blood_min=0.2498
+Running splice_transformer
+step  499 | splice_boundary=0.0743 splice_specificity_brain_max=0.4108 splice_specificity_blood_min=0.2386
+Running splice_transformer
+step  500 | splice_boundary=0.0718 splice_specificity_brain_max=0.3872 splice_specificity_blood_min=0.2489
+ToolPool exited
+
+500 steps in 293.5s  ->  0.59s per step
+extrapolated 500 steps: 4.9 min
+
+--------- DESIGNED INTRON (297 bp) ---------
+AGTCTCACTGCGGATAACGTACCCATCTCTCTCCACTTTTTTCTTGCTGGTAGTGTTACTCGAGCGAGCCATCATGCGCACATCACTGACGTGGGTTAGAGAATATACAGGGCTCAAGCATGGAGGGTCGTAGAGTATAGTAGTGGTCCAACAAGGGGCTCAGTACTAGAGCATAACAGTTTAACAGCGATTTAACCCGTAAGTAGCCATTGTCCTAAACAAGCCTAAAGCACATAGACAGTGAGCCACACACATACTTATCTAAGTAGCTTCCAGACAGATTCGGGTTTCATTTCT
+
+exported to intron_results_500

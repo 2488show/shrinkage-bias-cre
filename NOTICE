@@ -1,0 +1,37 @@
+NOTICE — Third-Party Licenses
+==============================
+
+This repository contains code and uses model weights from third-party sources.
+The MIT license in LICENSE applies only to the original code in this repository.
+
+## Malinois / boda2
+
+Architecture code in train_malinois_arms.py is derived from boda2
+(https://github.com/sjgosai/boda2).
+
+- boda2 source code: MIT License
+- boda2 model weights: AGPL-3.0
+
+The pretrained Malinois checkpoint used for fine-tuning is covered by AGPL-3.0.
+Fine-tuned checkpoint files (*.pt) are not distributed in this repository.
+
+## AlphaGenome / alphaMPRA
+
+alphaMPRA predictions were generated using alphagenome-ft-mpra v0.1.2
+(https://github.com/google-deepmind/alphagenome).
+
+AlphaGenome model weights are licensed for NON-COMMERCIAL USE ONLY under
+Google DeepMind's terms. This does not restrict publishing results obtained
+with the weights, but the weights themselves may not be redistributed
+commercially. The weights are not included in this repository.
+
+## Gosai et al. lentiMPRA Data
+
+Training and evaluation data are from:
+  Gosai SJ et al. (2024). "Machine-guided design of cell-type-targeting
+  cis-regulatory elements." Nature 634:1211–1220.
+  DOI: 10.1038/s41586-024-08070-z
+
+The raw data files (*.npy, mpra_holdout_full.tsv) are not distributed in this
+repository. Prediction output files (preds.tsv, *_preds_10k.tsv) are derived
+from that dataset and included for reproducibility.
