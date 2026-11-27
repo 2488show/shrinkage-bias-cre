@@ -6,24 +6,40 @@ The MIT license in LICENSE applies only to the original code in this repository.
 
 ## Malinois / boda2
 
-Architecture code in train_malinois_arms.py is derived from boda2
+Architecture code in train_malinois_arms.py (BassetBranched, Conv1dNorm,
+LinearNorm, GroupedLinear, BranchedLinear) is derived from boda2
 (https://github.com/sjgosai/boda2).
 
-- boda2 source code: MIT License
-- boda2 model weights: AGPL-3.0
+boda2 uses a split license:
+- Model, model weights, and architecture code: MIT License (LICENSE.mit)
+- Rest of the repository: AGPL-3.0 (LICENSE)
 
-The pretrained Malinois checkpoint used for fine-tuning is covered by AGPL-3.0.
-Fine-tuned checkpoint files (*.pt) are not distributed in this repository.
+The derived architecture code in this repository falls under MIT per boda2's
+split license terms. No AGPL-3.0-covered code from boda2 is incorporated here.
+
+The pretrained Malinois checkpoint used for fine-tuning is a model weight
+(MIT-licensed under the split). Fine-tuned checkpoint files (*.pt) are not
+distributed in this repository.
 
 ## AlphaGenome / alphaMPRA
 
-alphaMPRA predictions were generated using alphagenome-ft-mpra v0.1.2
-(https://github.com/google-deepmind/alphagenome).
+alphaMPRA predictions were generated using:
+- alphagenome-ft-mpra (https://github.com/Al-Murphy/alphagenome_FT_MPRA)
+  Fine-tuning code: Apache-2.0
+- Fine-tuned checkpoints (https://huggingface.co/Al-Murphy/alphagenome-encoder-ft)
+  Derivative weights under AlphaGenome Model Terms (non-commercial)
+- Base model (https://huggingface.co/google/alphagenome-all-folds)
+  Access-gated; AlphaGenome Model Terms (non-commercial)
+  https://deepmind.google.com/science/alphagenome/model-terms
 
 AlphaGenome model weights are licensed for NON-COMMERCIAL USE ONLY under
-Google DeepMind's terms. This does not restrict publishing results obtained
-with the weights, but the weights themselves may not be redistributed
-commercially. The weights are not included in this repository.
+Google DeepMind's AlphaGenome Model Terms. Base parameters belong to
+Google LLC. This does not restrict publishing results obtained with the
+weights, but the weights themselves may not be redistributed commercially.
+No weights are included in this repository.
+
+Citation: Murphy A, Durán A, Koo PK (2026). "Adapting AlphaGenome to MPRA
+data." Genomics x AI Blog. DOI: 10.5281/zenodo.20272900
 
 ## Gosai et al. lentiMPRA Data
 
